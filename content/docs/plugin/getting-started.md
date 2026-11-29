@@ -23,14 +23,16 @@ pwsh -File Plugins/DreamFX/.skill/dfx.ps1 list
 
 ## 2. 源文件的位置 [#2-where-source-lives]
 
-源文件位于 `DFX/` 目录下，可以是项目自身的，也可以是某个插件的：
+源文件位于 `DreamSource/FX/` 目录下，可以是项目自身的，也可以是某个插件的：
 
 ```
-DevTest/DFX/                        Root=""  or  Root="Game"     -> /Game
-DevTest/Plugins/MoonToon/DFX/       Root="Plugin.MoonToon"       -> /MoonToon
+DevTest/DreamSource/FX/                     Root=""  or  Root="Game"     -> /Game
+DevTest/Plugins/MoonToon/DreamSource/FX/    Root="Plugin.MoonToon"       -> /MoonToon
 ```
 
-文件头部的 `Root="..."` 指明其 `Name="..."` 相对于哪个内容根目录。位于 `DFX/Effects/NS_Spark.dfs`、声明了 `Name="Effects/NS_Spark"` 且带有 `Root="Game"` 的文件会构建出 `/Game/Effects/NS_Spark`。
+项目目录是一个设置项（*Project Settings ▸ Dream Source ▸ FX*）。仍然保留旧 `DFX/` 目录的项目或插件依然可以正常工作，但会出现弃用警告；规则和迁移方法见 [DreamSource 布局](/docs/start/project-layout#the-dreamsource-layout)。
+
+文件头部的 `Root="..."` 指明其 `Name="..."` 相对于哪个内容根目录。位于 `DreamSource/FX/Effects/NS_Spark.dfs`、声明了 `Name="Effects/NS_Spark"` 且带有 `Root="Game"` 的文件会构建出 `/Game/Effects/NS_Spark`。
 
 三种扩展名：
 
@@ -44,7 +46,7 @@ DevTest/Plugins/MoonToon/DFX/       Root="Plugin.MoonToon"       -> /MoonToon
 
 ## 3. 你的第一个效果 [#3-your-first-effect]
 
-创建 `DFX/Effects/NS_Hello.dfs`：
+创建 `DreamSource/FX/Effects/NS_Hello.dfs`：
 
 ```cpp
 System(Name="Effects/NS_Hello", Root="Game")
@@ -106,7 +108,7 @@ System(Name="Effects/NS_Hello", Root="Game")
 构建它：
 
 ```bash
-pwsh -File Plugins/DreamFX/.skill/dfx.ps1 build DFX/Effects/NS_Hello.dfs
+pwsh -File Plugins/DreamFX/.skill/dfx.ps1 build DreamSource/FX/Effects/NS_Hello.dfs
 ```
 
 你应该会看到 `1 built, 0 up to date, 0 failed | 0 error(s)`，并且该资产会列在"本次运行写入磁盘的资产"下。在编辑器中打开 `/Game/Effects/NS_Hello`，它就能播放。
@@ -120,7 +122,7 @@ pwsh -File Plugins/DreamFX/.skill/dfx.ps1 build DFX/Effects/NS_Hello.dfs
 每条诊断都是一个 `DFXnnnn`，带有文件、行和列：
 
 ```
-DFX/Effects/NS_Hello.dfs(31,17): error DFX3003: Module 'GravityForce' has no input named 'Gravty'.
+DreamSource/FX/Effects/NS_Hello.dfs(31,17): error DFX3003: Module 'GravityForce' has no input named 'Gravty'.
 Did you mean 'Gravity'? Available inputs: Gravity, CoordinateSpace
 ```
 
@@ -137,7 +139,7 @@ pwsh -File Plugins/DreamFX/.skill/dfx.ps1 schema GravityForce
 
 ## 5. 迭代 [#5-iterating]
 
-保存并重新构建已经接好：编辑器会监视每个 `DFX/` 根目录，并在源文件保存时重新构建它。在 Niagara 编辑器中打开生成的资产，它会在每次重新构建时刷新——这就是实时预览，无需任何配置。
+保存即重建已经接好：编辑器会监视每个源根目录，并在源文件保存时重新构建它。在 Niagara 编辑器中打开生成的资产，它会在每次重新构建时刷新——这就是实时预览，且无需任何配置。
 
 保存只写入自上次构建以来发生变化的内容——修改一个值只需一刹那，而不用重新构建整个系统——并且当它无法信任资产的最后状态时，会自动回退到完整重新构建。参见 [tools/incremental-builds.md](/docs/plugin/tools/incremental-build-reference)。
 
@@ -159,7 +161,7 @@ pwsh -File Plugins/DreamFX/.skill/dfx.ps1 schema GravityForce
 
 其中有两项在使用前值得先了解一下：
 
-- **Open DreamFX Workspace** 会写入 `DFX/DreamFX.code-workspace`，每个源根目录对应一个文件夹，并在 VSCode 中打开它。该文件每次都会被完整重写，所以请把每用户的设置放在 `DFX/.vscode/` 中。
+- **Open DreamFX Workspace** 会写入 `DreamSource/FX/DreamFX.code-workspace`，每个源根目录对应一个文件夹，并在 VSCode 中打开它。该文件每次都会被完整重写，所以请把每用户设置放在 `DreamSource/FX/.vscode/` 中。
 - **采纳（Adopt）** 不是导出。导出会写入一份你可以阅读*并编辑*的副本：保存它会重新构建一个位于 `/<mount>/Decompiled/<original directory>/<asset>` 的镜像，而绝不是它读取自的那个资产。采纳则让文本成为该资产的唯一事实来源，并且当资产的任何方面无法被表达时会拒绝执行。完整对比见 [tools/editor-integration.md](/docs/tools/editor#export-vs-adopt)。
 
 构建失败现在会弹出吐司通知，带有一个直接跳转到出错行的 **Open in VSCode** 链接，而"此资产为生成资产"的警告也带有一个指向其源文件的链接。
@@ -195,7 +197,7 @@ pwsh -File Plugins/DreamFX/.skill/ci.ps1
 - **[tools/editor-integration.md](/docs/tools/editor)** —— 每个菜单、每个吐司通知、工作区文件、VSCode 发现机制，以及如何从 Python 调用相同的命令。
 - **[tools/incremental-builds.md](/docs/plugin/tools/incremental-build-reference)** —— 保存会写入什么、每种编辑的代价，以及构建何时会回退到完整重新构建。
 - **[diagnostics/](/docs/plugin/diagnostics/readme)** —— 每一个 `DFXnnnn`。
-- **[../CHANGELOG.md](https://github.com/TypeDreamMoon/DreamFX/blob/6d590c5e6f775fd46f19d872df0402eea97e8b8a/CHANGELOG.md)** —— 每个版本涵盖的内容，以及已知问题列表。
+- **[../CHANGELOG.md](https://github.com/TypeDreamMoon/DreamFX/blob/f182975d801dc95c893d6d6cbf5bce5539163703/CHANGELOG.md)** —— 每个版本涵盖的内容，以及已知问题列表。
 
 要对你自己的内容提出覆盖度问题——其中有多大比例 DreamFX 已经能够表示，哪些缺口值得填补——你可以自己运行：
 

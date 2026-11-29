@@ -8,7 +8,7 @@ description: "从空目录到一个能运行的 NS_Hello——一个 .dfs、一�
 
 ## 编写源文件 [#write-the-source]
 
-在项目的 `DFX/` 下创建 `Effects/NS_Hello.dfs`：
+在项目的 `DreamSource/FX/` 下创建 `Effects/NS_Hello.dfs`（[源文件所在位置](/docs/start/project-layout#the-dreamsource-layout)；仍在使用旧的 `DFX/` 的项目则沿用该位置）：
 
 ```cpp
 System(Name="Effects/NS_Hello", Root="Game")
@@ -73,7 +73,7 @@ System(Name="Effects/NS_Hello", Root="Game")
 ## 构建 [#build-it]
 
 ```bash
-pwsh -File Plugins/DreamFX/.skill/dfx.ps1 build DFX/Effects/NS_Hello.dfs
+pwsh -File Plugins/DreamFX/.skill/dfx.ps1 build DreamSource/FX/Effects/NS_Hello.dfs
 ```
 
 你应该会看到 `1 built, 0 up to date, 0 failed | 0 error(s)`，并且该资产会列在“本次运行写入磁盘的资产”下。在编辑器中打开 `/Game/Effects/NS_Hello`，它就能播放。
@@ -93,7 +93,7 @@ pwsh -File Plugins/DreamFX/.skill/dfx.ps1 build DFX/Effects/NS_Hello.dfs
 每条诊断都是一个 `DFXnnnn`，带有文件、行和列：
 
 ```text
-DFX/Effects/NS_Hello.dfs(31,17): error DFX3003: Module 'GravityForce' has no input named 'Gravty'.
+DreamSource/FX/Effects/NS_Hello.dfs(31,17): error DFX3003: Module 'GravityForce' has no input named 'Gravty'.
 Did you mean 'Gravity'? Available inputs: Gravity, CoordinateSpace
 ```
 
@@ -141,5 +141,5 @@ pwsh -File Plugins/DreamFX/.skill/dfx.ps1 schema GravityForce
   }
   ```
 
-  - **[布局与命名](/docs/start/project-layout)**——`DFX/` 根、`Root` 和 `Name` 如何解析、模块搜索路径。
+  - **[布局与命名](/docs/start/project-layout)**——源根目录与 DreamSource 布局、`Root` 和 `Name` 如何解析、模块搜索路径。
   - **[`.dfs` 参考](/docs/language/dfs)**——Settings、Properties、六个栈、渲染器、`from`、`Defaults`。

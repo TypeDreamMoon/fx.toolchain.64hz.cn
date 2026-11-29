@@ -3,7 +3,7 @@ title: "DreamFXLang 速查表"
 description: "DreamFXLang 速查表"
 ---
 
-一页讲完整门语言：三种文件类型、系统的形态、值的写法，以及最耗时的那些错误。本页中的完整系统由插件的 gate 构建。要了解某一行背后的规则，请阅读[语言参考](/docs/language/overview)；要查某个代码，请阅读[诊断](/docs/plugin/diagnostics/readme)，或同样数据的 JSON 版本[`diagnostics/codes.json`](https://github.com/TypeDreamMoon/DreamFX/blob/6d590c5e6f775fd46f19d872df0402eea97e8b8a/Docs/diagnostics/codes.json)。
+一页讲完整门语言：三种文件类型、系统的形态、值的写法，以及最耗时的那些错误。本页中的完整系统由插件的 gate 构建。要了解某一行背后的规则，请阅读[语言参考](/docs/language/overview)；要查某个代码，请阅读[诊断](/docs/plugin/diagnostics/readme)，或同样数据的 JSON 版本[`diagnostics/codes.json`](https://github.com/TypeDreamMoon/DreamFX/blob/f182975d801dc95c893d6d6cbf5bce5539163703/Docs/diagnostics/codes.json)。
 
 DreamFXLang 不是 HLSL、C++ 或任何其他 Niagara 工具的语法。**模块输入名来自真实资产**：在调用模块之前先运行 `dfx.ps1 schema <Module>`（或在编辑器中查看该模块）。
 
@@ -15,12 +15,12 @@ DreamFXLang 不是 HLSL、C++ 或任何其他 Niagara 工具的语法。**模块
 | `.dfe` | `Emitter(Name="…", Root="…") { … }` | 自身不构建任何内容 — 通过 `Emitter X from "…"` 复制到系统中 |
 | `.dfm` | `Module(…) { … }` 或 `DynamicInput(…) { … }` | a `UNiagaraScript` |
 
-源文件位于 `DFX/` 下。`Root="Game"`（或留空）构建到 `/Game` 下，`Root="Plugin.MyPlugin"` 构建到该插件下；`Name="Effects/NS_Spark"` 是它下面的路径。
+源文件位于 `DreamSource/FX/` 下（Project Settings > Dream Source > FX；仍在使用已弃用的 `DFX/` 的项目依然可以正常工作）。`Root="Game"`（或留空）构建到 `/Game` 下，`Root="Plugin.MyPlugin"` 构建到该插件下；`Name="Effects/NS_Spark"` 是它下面的路径。
 
 ## 系统 [#a-system]
 
 ```cpp
-// DFX/CheatSheet/NS_CheatSheetSparks.dfs -- a burst of sparks that fly out, fall and fade, once a second
+// DreamSource/FX/CheatSheet/NS_CheatSheetSparks.dfs -- a burst of sparks that fly out, fall and fade, once a second
 System(Name="CheatSheet/NS_CheatSheetSparks", Root="Game")
 {
     Settings = {

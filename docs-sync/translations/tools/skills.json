@@ -1,16 +1,16 @@
 {
   "version": 2,
-  "status": "outdated",
-  "sourceHash": null,
+  "status": "current",
+  "sourceHash": "b4d7036da1585d6833d9e216e971b1884ed9c29752dca119dccae6ac76d8e725",
   "sourceRevision": "6d590c5e6f775fd46f19d872df0402eea97e8b8a",
   "sources": [
     {
       "path": "Docs/tools/skills.md",
-      "alignedRevision": "15f17c4697f6",
-      "alignedPage": "7a0faeec89fd",
-      "translationHash": "bf3cb8c7b51756758225564961980c7ef299bb8eb0f595f2e84f2bdab952c63d"
+      "alignedRevision": "6d590c5e6f77",
+      "alignedPage": "7aadc45cfa60",
+      "translationHash": "9098620689ec3dd9b0063663d4dccab23e8cf94717eb005476d203cc43fa3414"
     }
   ],
   "translationFile": "content/docs/tools/skills.md",
-  "translationHash": "316c784faba20fb68b10559a5dd58f8522c7605fe8813283005670b49f72e4b8"
+  "translationHash": "2ccab7cc437d6b2d821e8ab60c5a174ad71074422705a32f7e8f7d2ef0397681"
 }

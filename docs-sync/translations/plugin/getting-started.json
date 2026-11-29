@@ -1,16 +1,16 @@
 {
   "version": 2,
-  "status": "outdated",
-  "sourceHash": null,
+  "status": "current",
+  "sourceHash": "29b8465b488b10f99fcc6280a2d317591a46b871e38514441979a6d095a6d633",
   "sourceRevision": "6d590c5e6f775fd46f19d872df0402eea97e8b8a",
   "sources": [
     {
       "path": "Docs/getting-started/quickstart.md",
-      "alignedRevision": "37dd25b1940d",
-      "alignedPage": "5d28e579c044",
-      "translationHash": "f7094599ce04133498fa2bc3f611aadcbc5ead82f03cf46fa5d216190913f56a"
+      "alignedRevision": "6d590c5e6f77",
+      "alignedPage": "9883236bb1b8",
+      "translationHash": "6308cc315ac7f171bcc5d849cd23391e457c9931144dbd5ef2970097bc005228"
     }
   ],
   "translationFile": "content/docs/plugin/getting-started.md",
-  "translationHash": "fdaa159c1ae030439dcf19f7afb583ca65090887c288a8b9d8a8b8bd6193f406"
+  "translationHash": "334ae3728f61ae59ecd6e99b629e77f510eebfe6a902efc21ad648947b271956"
 }

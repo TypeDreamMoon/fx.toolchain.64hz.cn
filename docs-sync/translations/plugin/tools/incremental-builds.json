@@ -1,16 +1,16 @@
 {
   "version": 2,
-  "status": "outdated",
-  "sourceHash": null,
+  "status": "current",
+  "sourceHash": "c9aa236dd919a0adb128a938d4d90a6c15eabcf4a7a0885747a6ad064dd818a9",
   "sourceRevision": "6d590c5e6f775fd46f19d872df0402eea97e8b8a",
   "sources": [
     {
       "path": "Docs/tools/build-on-save.md",
-      "alignedRevision": "37dd25b1940d",
-      "alignedPage": "cb9f30c9f33d",
-      "translationHash": "9db498c82d76a2191fac144998805bcb2f1a8ee4e78d0f82affaca5be68b627a"
+      "alignedRevision": "6d590c5e6f77",
+      "alignedPage": "86ac88fa64fb",
+      "translationHash": "fd36222fef5e9d929843770487df3ec5eea4b372db44f79220f816fade1aca8d"
     }
   ],
   "translationFile": "content/docs/plugin/tools/incremental-builds.md",
-  "translationHash": "8d1031af84dd5937cd4e7f28feab62ef43b56856ea46fa70e89f70f83a5e3322"
+  "translationHash": "731726d4d676828103277ef149257efdd26c2f876ac9f1cd22890b20f6b95e3f"
 }

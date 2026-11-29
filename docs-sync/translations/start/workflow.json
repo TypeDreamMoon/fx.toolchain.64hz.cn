@@ -1,16 +1,16 @@
 {
   "version": 2,
-  "status": "outdated",
-  "sourceHash": null,
+  "status": "current",
+  "sourceHash": "85d182c69ca32016a88cac645080f6e99cb45c43877b917fa0512553dc006b9b",
   "sourceRevision": "6d590c5e6f775fd46f19d872df0402eea97e8b8a",
   "sources": [
     {
       "path": "Docs/getting-started/workflow.md",
-      "alignedRevision": "b8541f5d92b2",
-      "alignedPage": "a938e3233cd7",
-      "translationHash": "b7b26df24192304694ba5e60a841e37eb6ac443b0f1a9de42481d0c5a83884b2"
+      "alignedRevision": "6d590c5e6f77",
+      "alignedPage": "f42f88d88172",
+      "translationHash": "e36f5e0fe23fc1ddccab312ac72e10334ea9bfcb4778903f4ef967ac6f7c05eb"
     }
   ],
   "translationFile": "content/docs/start/workflow.md",
-  "translationHash": "bc0914ad49a6615ead19000eb89de0856092f9a6050eb25bd1620001dc79ccbc"
+  "translationHash": "9072fb00ac683bdf519901c51ff0ba1e2315045ffe8d133544932beba49ee6c1"
 }

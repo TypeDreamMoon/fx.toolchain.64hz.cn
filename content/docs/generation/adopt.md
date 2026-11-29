@@ -7,7 +7,7 @@ description: "两者都会反编译；区别在于之后发生的事 —— 镜�
 
 | | **Export .dfs** | **Adopt** |
 | :-- | :-- | :-- |
-| 写入位置 | `DecompiledOutputDirectory`（默认 `DFX/Decompiled`） | 真正的源码根 —— `<Project>/DFX/…` 或 `<Plugin>/DFX/…` |
+| 写入位置 | `DecompiledOutputDirectory`（默认 `<source directory>/Decompiled`） | 真正的源码根 —— `<Project>/DreamSource/FX/…` 或 `<Plugin>/DreamSource/FX/…`（当旧版 `DFX/` 正是当前使用的目录时，就是它） |
 | `Name=` 名称 | `Decompiled/<original directory>/<asset>` —— 一个**镜像** | 原始资产 |
 | 是否被构建拾取 | 是 —— 保存其中一个会重建它的镜像 | 是 |
 | 是否修改资产 | **从不** | 是：根据新源码重建它并打上来源标记 |
@@ -20,7 +20,7 @@ description: "两者都会反编译；区别在于之后发生的事 —— 镜�
 
 ```
 /Game/FX/NS_X
-   └─ export ─> DFX/Decompiled/Game/FX/NS_X.dfs
+   └─ export ─> DreamSource/FX/Decompiled/Game/FX/NS_X.dfs
                 Name="Decompiled/FX/NS_X"
                    └─ build ─> /Game/Decompiled/FX/NS_X      (the original is untouched)
 ```
@@ -38,7 +38,7 @@ description: "两者都会反编译；区别在于之后发生的事 —— 镜�
 如果有任何无法表示的内容 → **拒绝**，并列出是什么（[DFX8010](/docs/diagnostics/dfx8xxx#dfx8010)）。
 
 ### 根据挂载点推导出源码路径 [#work-out-the-source-path-from-the-mount-point]
-`/Game/FX/NS_X` → `<Project>/DFX/FX/NS_X.dfs`; `/MoonToon/FX/NS_X` → `<MoonToon>/DFX/FX/NS_X.dfs`.
+`/Game/FX/NS_X` → `<Project>/DreamSource/FX/FX/NS_X.dfs`；`/MoonToon/FX/NS_X` → `<MoonToon>/DreamSource/FX/FX/NS_X.dfs`。目录由[布局规则](/docs/start/project-layout#which-directory-is-read) 决定，因此仍使用 `DFX/` 的项目或插件会采纳到其 `DFX/` 中。
 
 ### 检查是否已有其他东西声明了此资产 [#check-nothing-else-already-declares-this-asset]
 如果有 → **拒绝**（[DFX8011](/docs/diagnostics/dfx8xxx#dfx8011)）。两份源码会在交替构建时互相覆盖。
@@ -78,7 +78,7 @@ description: "两者都会反编译；区别在于之后发生的事 —— 镜�
 pwsh -File Plugins/DreamFX/.skill/dfx.ps1 decompile /Game/VFX/NS_Explosion
 
 # write it to a file
-pwsh -File Plugins/DreamFX/.skill/dfx.ps1 decompile /Game/VFX/NS_Explosion -Out DFX/Decompiled/NS_Explosion.dfs
+pwsh -File Plugins/DreamFX/.skill/dfx.ps1 decompile /Game/VFX/NS_Explosion -Out DreamSource/FX/Decompiled/NS_Explosion.dfs
 
 # a whole tree
 pwsh -File Plugins/DreamFX/.skill/dfx.ps1 decompile-all -Path=/Game/VFX

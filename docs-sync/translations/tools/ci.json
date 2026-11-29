@@ -1,16 +1,16 @@
 {
   "version": 2,
-  "status": "outdated",
-  "sourceHash": null,
+  "status": "current",
+  "sourceHash": "9a32da9b9c76351611df39af167ce31ac070754397621d20669a0c9969b59610",
   "sourceRevision": "6d590c5e6f775fd46f19d872df0402eea97e8b8a",
   "sources": [
     {
       "path": "Docs/tools/ci.md",
-      "alignedRevision": "3d109c3788ea",
-      "alignedPage": "fdc7a79a46dc",
-      "translationHash": "0891b74475e27b7ff30103dfb5ade077fc108cb70fc714cafe4e614532df20fb"
+      "alignedRevision": "6d590c5e6f77",
+      "alignedPage": "6ff3f9eba5e8",
+      "translationHash": "d76fa11f9c0cd89bb12356c9f17fe90a5013decf7fa1806a8252cf631b2cf0b8"
     }
   ],
   "translationFile": "content/docs/tools/ci.md",
-  "translationHash": "cc142488c93ec2fbf513e972cb1710d275ad3e2bfc4fe0c5e9fa18260033d68f"
+  "translationHash": "5bb0f897c302b369923af1597b34ed901eade100995aa5d9320bcd8ade153b72"
 }

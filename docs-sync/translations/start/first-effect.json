@@ -1,16 +1,16 @@
 {
   "version": 2,
-  "status": "outdated",
-  "sourceHash": null,
+  "status": "current",
+  "sourceHash": "b027c3a4912b587f525ee0f878db01e4c4c414461d41ad817eede453b1c651f5",
   "sourceRevision": "6d590c5e6f775fd46f19d872df0402eea97e8b8a",
   "sources": [
     {
       "path": "Docs/getting-started/first-effect.md",
-      "alignedRevision": "37dd25b1940d",
-      "alignedPage": "d195dc4485f5",
-      "translationHash": "a397db83a660eb1f885a323cf281177a492e8f22212db8c94e38cad2f1c7882c"
+      "alignedRevision": "6d590c5e6f77",
+      "alignedPage": "0a6d7c8fe3de",
+      "translationHash": "31fed9b1682a5c9f4557588cdc9a93348f3e3c41f2dc826edba28dd6e387509f"
     }
   ],
   "translationFile": "content/docs/start/first-effect.md",
-  "translationHash": "406051857db586220a4dc6c704a4b35105f1a6bf14dd9b0bcd639446657d77c0"
+  "translationHash": "d81b0354d53d43275a1b6367c92adc1a299a51618cdb9e0d8032cba97d6fc6d6"
 }

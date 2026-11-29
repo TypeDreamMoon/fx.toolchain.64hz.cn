@@ -1,16 +1,16 @@
 {
   "version": 2,
-  "status": "outdated",
-  "sourceHash": null,
+  "status": "current",
+  "sourceHash": "f9ef57fa71a2680d59c269ef6cbd947a64a5fdf62f96cf2e09c62c906da7e377",
   "sourceRevision": "6d590c5e6f775fd46f19d872df0402eea97e8b8a",
   "sources": [
     {
       "path": "Docs/diagnostics/overview.md",
-      "alignedRevision": "37dd25b1940d",
-      "alignedPage": "c8d602fda480",
-      "translationHash": "b7bac06073c9cecbfcd6089cbc1ede105f2a54c3c7b757676f48a01db0109236"
+      "alignedRevision": "6d590c5e6f77",
+      "alignedPage": "08cef6be0222",
+      "translationHash": "ae4466b6e78030e920358cb4be717e3b824eb1bd754bf899f8b83d5d5aa5fe70"
     }
   ],
   "translationFile": "content/docs/diagnostics/index.md",
-  "translationHash": "1d25fd9d725ae8487725211305f98ab6d01118e4a71c093203731fa8561ac2b7"
+  "translationHash": "6c74ccf838373954e477d4649c231b512d33d63ef43ae187cca2520e66d886ae"
 }

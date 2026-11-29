@@ -1,16 +1,16 @@
 {
   "version": 2,
-  "status": "outdated",
-  "sourceHash": null,
+  "status": "current",
+  "sourceHash": "ddcc88a2145f4229078d291278de967b768aef4c1cd957f91b41c5071bf0f99c",
   "sourceRevision": "6d590c5e6f775fd46f19d872df0402eea97e8b8a",
   "sources": [
     {
       "path": "Docs/diagnostics/DFX1xxx.md",
-      "alignedRevision": "b8541f5d92b2",
-      "alignedPage": "0c032f6fb40f",
-      "translationHash": "f512a4a0500cad940652cf2a2d0b444a2e5748eb74fa2363ff38b633d508ef23"
+      "alignedRevision": "6d590c5e6f77",
+      "alignedPage": "8f7eb8ae5daf",
+      "translationHash": "c03824b10b62470ca7f5dbb3349545d76c98b55bca46a6c6d7b3ac5ea0452b7d"
     }
   ],
   "translationFile": "content/docs/diagnostics/dfx1xxx.md",
-  "translationHash": "67f3d4162f4f8508b2f443cf0a7efa57b2fa8ddf9120981298f732efdfbd1af8"
+  "translationHash": "888967908d89a10e7adfc66ca1ad574a0300e3455635d79ce83f52d30328b559"
 }

@@ -1,16 +1,16 @@
 {
   "version": 2,
-  "status": "outdated",
-  "sourceHash": null,
+  "status": "current",
+  "sourceHash": "875adcfa5f1a0bc13a1f42eeece7fa3e58f40b06a7285466f89255143f8e502f",
   "sourceRevision": "6d590c5e6f775fd46f19d872df0402eea97e8b8a",
   "sources": [
     {
       "path": "Docs/tools/headless-compilation.md",
-      "alignedRevision": "37dd25b1940d",
-      "alignedPage": "0b0868e9b465",
-      "translationHash": "f50fc9571f95e588d792ca2d5a366d68582dc474aa0bcc6db44a245659fec357"
+      "alignedRevision": "6d590c5e6f77",
+      "alignedPage": "e4fff77de686",
+      "translationHash": "326d30e3eba404d45e4be1582b7b299b8c4a49bd78cc114cb29226cf475e3702"
     }
   ],
   "translationFile": "content/docs/tools/cli.md",
-  "translationHash": "48bfba2d0df4c5220e57350bfa8107de8019cd6d3a079df482fd2636aa3a50ad"
+  "translationHash": "01ea5c6d5ad1942c96b03fdb77a15ceeaad0cf3a8836d2df403f2f379462e8b6"
 }
