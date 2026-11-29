@@ -3,7 +3,7 @@ title: "编辑器集成"
 description: "编辑器集成"
 ---
 
-> [DreamFX](https://github.com/TypeDreamMoon/DreamFX/blob/efcccb337c29ff6505c715cc86e728cb9052be36/README.md) » **编辑器集成**
+> [DreamFX](https://github.com/TypeDreamMoon/DreamFX/blob/1066915bd4162ab9490b0fa495f76a66df83f2b1/README.md) » **编辑器集成**
 
 DreamFX 挂接到 Unreal 编辑器 UI 的每一处：Tools 菜单、关卡编辑器工具栏、Content Browser 资产上下文菜单，以及 Niagara 系统与脚本编辑器工具栏。
 
@@ -50,7 +50,7 @@ DreamFX 挂接到 Unreal 编辑器 UI 的每一处：Tools 菜单、关卡编辑
 
 ### System 子菜单 [#system-submenu]
 
-`DreamFX.SystemActions` —— 标签 **DreamFX**，图标 `Icons.Settings`。它的内容取决于该资产是否带有 DreamFX [溯源戳](https://github.com/TypeDreamMoon/DreamFX/blob/efcccb337c29ff6505c715cc86e728cb9052be36/README.md)，因为生成出来的资产和导入进来的资产需要的是相反的两件事。
+`DreamFX.SystemActions` —— 标签 **DreamFX**，图标 `Icons.Settings`。它的内容取决于该资产是否带有 DreamFX [溯源戳](https://github.com/TypeDreamMoon/DreamFX/blob/1066915bd4162ab9490b0fa495f76a66df83f2b1/README.md)，因为生成出来的资产和导入进来的资产需要的是相反的两件事。
 
 **没有溯源戳**（DreamFX 没做过它），分区 `DreamFX.DecompileActions`，标题为 *Decompiler*：
 
@@ -105,7 +105,7 @@ DreamFX 挂接到 Unreal 编辑器 UI 的每一处：Tools 菜单、关卡编辑
 
 watcher 还会跟随 DFX 根之外的 `.dfs` `Parent` 链和发射器 `from` 引用。只有 DFX 根会被递归监视。每个根所在的目录、每个外部引用所在的目录以及该目录的父目录采用浅层监视——只监视直接子项——这样根或依赖目录被重命名、删除或替换时能被发现，而无需接收项目下的每一次写入（`Saved/`、`Intermediate/`、`DerivedDataCache/`）。缺失的引用通过其最近的现有祖先被监视，因此创建缺失的父目录或发射器源会恢复重建。目录移动、重命名、删除和重新扫描事件会使先前的依赖图和新发现的源都失效；一个被替换掉的被监视目录会重新订阅。外部源会触发其在根内的依赖项；它们不会仅仅因为被监视而获得独立构建目标。
 
-源的位置是它的 DFX 根加上它在该根内的路径。移动或重命名一个源而不改变其内容，会使普通构建重新生成资产并更新其溯源。同一棵树在另一个绝对路径下签出——队友的机器、CI、测试主机——仍是相同位置，因此不会重建；从戳记打开或重建的命令会先解析记录的绝对路径，再解析相对于根的路径。Verify 始终是只读的。
+源的位置是它的 DFX 根加上它在该根内的路径，这也是戳记记录的全部内容（[源被记录的位置](/docs/generation/provenance#where-the-source-is-recorded)）。移动或重命名一个源而不改变其内容，会使普通构建重新生成资产并更新其溯源。同一棵树在另一个绝对路径下签出——队友的机器、CI、测试主机——仍是相同位置，因此不会重建；从戳记打开或重建的命令会在本机查找该根，再把路径拼接到它上面。Verify 始终是只读的。
 
 | Toast | 条件 |
 | :-- | :-- |

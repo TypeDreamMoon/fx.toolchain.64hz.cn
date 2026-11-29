@@ -3,7 +3,7 @@ title: "增量构建"
 description: "增量构建"
 ---
 
-> [DreamFX](https://github.com/TypeDreamMoon/DreamFX/blob/efcccb337c29ff6505c715cc86e728cb9052be36/README.md) » **增量构建**
+> [DreamFX](https://github.com/TypeDreamMoon/DreamFX/blob/1066915bd4162ab9490b0fa495f76a66df83f2b1/README.md) » **增量构建**
 
 过去保存一个 `.dfs` 会清空其系统中每个堆栈并重建全部内容，因此一次保存的开销与整个系统的大小成正比，而不是与本次编辑成比例。增量构建会将新的构建计划与上一次构建记录的计划进行比较，只写入差异部分。
 
