@@ -3,7 +3,7 @@ title: "Editor integration"
 description: "The Tools menu, the level toolbar, Content Browser actions, the Niagara editor toolbar, the toasts, the file watcher and the settings."
 ---
 
-> [DreamFX](https://github.com/TypeDreamMoon/DreamFX/blob/7153f1b18b0e42d343fbe3388fb9f9e6c0bc4d2c/README.md) » **Editor integration**
+> [DreamFX](https://github.com/TypeDreamMoon/DreamFX/blob/efcccb337c29ff6505c715cc86e728cb9052be36/README.md) » **Editor integration**
 
 Every place DreamFX attaches itself to the Unreal editor UI: the Tools menu, the Level Editor
 toolbar, the Content Browser asset context menus, and the Niagara system and script editor toolbars.
@@ -55,7 +55,7 @@ Added into the stock `GetAssetActions` section of the per-class asset context me
 ### System submenu
 
 `DreamFX.SystemActions` — label **DreamFX**, icon `Icons.Settings`. Its contents depend on whether
-the asset carries a DreamFX [provenance stamp](https://github.com/TypeDreamMoon/DreamFX/blob/7153f1b18b0e42d343fbe3388fb9f9e6c0bc4d2c/README.md), because a generated asset and an
+the asset carries a DreamFX [provenance stamp](https://github.com/TypeDreamMoon/DreamFX/blob/efcccb337c29ff6505c715cc86e728cb9052be36/README.md), because a generated asset and an
 imported one need opposite things.
 
 **Without provenance** (an asset DreamFX did not make), section `DreamFX.DecompileActions`,
@@ -143,11 +143,12 @@ dependency graph and the newly discovered sources; a watched directory that was 
 subscribed again. External sources trigger their in-root dependents; they do not acquire standalone
 build targets merely by being watched.
 
-A source's location is its DFX root plus its path inside that root. Moving or renaming a source
-without changing its contents makes an ordinary build regenerate the asset and update its
-provenance. The same tree checked out at another absolute path — a teammate's machine, CI, the test
-host — is the same location, so it is not rebuilt; commands that open or rebuild from the stamp
-resolve the recorded absolute path first and the root-relative path second. Verify remains
+A source's location is its DFX root plus its path inside that root, and that is all the stamp
+records ([where the source is recorded](/en/docs/generation/provenance#where-the-source-is-recorded)).
+Moving or renaming a source without changing its contents makes an ordinary build regenerate the
+asset and update its provenance. The same tree checked out at another absolute path — a teammate's
+machine, CI, the test host — is the same location, so it is not rebuilt; commands that open or
+rebuild from the stamp look the root up on this machine and join the path to it. Verify remains
 read-only.
 
 | Toast | Condition |
