@@ -2,7 +2,7 @@
 
 > DreamFX is an Unreal Engine plugin that generates Niagara systems, emitters and modules from text sources written in DreamFXLang (.dfs systems, .dfe reusable emitters, .dfm modules and dynamic inputs).
 
-The full text of the pages listed in https://fx.toolchain.64hz.cn/llms.txt, English, generated from the plugin repository TypeDreamMoon/DreamFX at 1066915bd416.
+The full text of the pages listed in https://fx.toolchain.64hz.cn/llms.txt, English, generated from the plugin repository TypeDreamMoon/DreamFX at 6d590c5e6f77.
 
 
 ---
@@ -15,7 +15,7 @@ One page of the language: the three file kinds, the shape of a system, how value
 mistakes that cost the most time. The complete system on this page is built by the plugin's gate. For the
 rules behind a line, read [the language reference](https://fx.toolchain.64hz.cn/en/docs/language/overview); for a code,
 [the diagnostics](https://fx.toolchain.64hz.cn/en/docs/plugin/diagnostics/readme) or the same data as JSON,
-[`diagnostics/codes.json`](https://github.com/TypeDreamMoon/DreamFX/blob/3d109c3788eab16d71f972a988765200b824a09c/Docs/diagnostics/codes.json).
+[`diagnostics/codes.json`](https://github.com/TypeDreamMoon/DreamFX/blob/6d590c5e6f775fd46f19d872df0402eea97e8b8a/Docs/diagnostics/codes.json).
 
 DreamFXLang is not HLSL, C++ or any other Niagara tool's syntax. **Module input names come from the real
 assets**: run `dfx.ps1 schema <Module>` (or read the module in the editor) before you call one.
@@ -28,13 +28,13 @@ assets**: run `dfx.ps1 schema <Module>` (or read the module in the editor) befor
 | `.dfe` | `Emitter(Name="…", Root="…") { … }` | nothing on its own — copied into a system with `Emitter X from "…"` |
 | `.dfm` | `Module(…) { … }` or `DynamicInput(…) { … }` | a `UNiagaraScript` |
 
-Sources live under `DFX/`. `Root="Game"` (or empty) builds under `/Game`, `Root="Plugin.MyPlugin"` under
+Sources live under `DreamSource/FX/` (Project Settings > Dream Source > FX; a project still on the deprecated `DFX/` keeps working). `Root="Game"` (or empty) builds under `/Game`, `Root="Plugin.MyPlugin"` under
 that plugin; `Name="Effects/NS_Spark"` is the path below it.
 
 ## A system
 
 ```cpp
-// DFX/CheatSheet/NS_CheatSheetSparks.dfs -- a burst of sparks that fly out, fall and fade, once a second
+// DreamSource/FX/CheatSheet/NS_CheatSheetSparks.dfs -- a burst of sparks that fly out, fall and fade, once a second
 System(Name="CheatSheet/NS_CheatSheetSparks", Root="Game")
 {
     Settings = {
@@ -855,8 +855,10 @@ Emitter Flash from "../Emitters/E_MoonFlashCard"
 }
 ```
 
-The path resolves relative to the referencing file first, then against every DFX root. The extension
-is optional.
+The path resolves relative to the referencing file first, then against every source root. A leading
+`DFX/` or `DreamSource/FX/` is dropped first, so a path written before the
+[DreamSource layout](https://fx.toolchain.64hz.cn/en/docs/start/project-layout#the-dreamsource-layout) still resolves. The
+extension is optional.
 
 ## Copy, not inheritance
 

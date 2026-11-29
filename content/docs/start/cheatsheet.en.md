@@ -7,7 +7,7 @@ One page of the language: the three file kinds, the shape of a system, how value
 mistakes that cost the most time. The complete system on this page is built by the plugin's gate. For the
 rules behind a line, read [the language reference](/en/docs/language/overview); for a code,
 [the diagnostics](/en/docs/plugin/diagnostics/readme) or the same data as JSON,
-[`diagnostics/codes.json`](https://github.com/TypeDreamMoon/DreamFX/blob/3d109c3788eab16d71f972a988765200b824a09c/Docs/diagnostics/codes.json).
+[`diagnostics/codes.json`](https://github.com/TypeDreamMoon/DreamFX/blob/6d590c5e6f775fd46f19d872df0402eea97e8b8a/Docs/diagnostics/codes.json).
 
 DreamFXLang is not HLSL, C++ or any other Niagara tool's syntax. **Module input names come from the real
 assets**: run `dfx.ps1 schema <Module>` (or read the module in the editor) before you call one.
@@ -20,13 +20,13 @@ assets**: run `dfx.ps1 schema <Module>` (or read the module in the editor) befor
 | `.dfe` | `Emitter(Name="…", Root="…") { … }` | nothing on its own — copied into a system with `Emitter X from "…"` |
 | `.dfm` | `Module(…) { … }` or `DynamicInput(…) { … }` | a `UNiagaraScript` |
 
-Sources live under `DFX/`. `Root="Game"` (or empty) builds under `/Game`, `Root="Plugin.MyPlugin"` under
+Sources live under `DreamSource/FX/` (Project Settings > Dream Source > FX; a project still on the deprecated `DFX/` keeps working). `Root="Game"` (or empty) builds under `/Game`, `Root="Plugin.MyPlugin"` under
 that plugin; `Name="Effects/NS_Spark"` is the path below it.
 
 ## A system
 
 ```cpp
-// DFX/CheatSheet/NS_CheatSheetSparks.dfs -- a burst of sparks that fly out, fall and fade, once a second
+// DreamSource/FX/CheatSheet/NS_CheatSheetSparks.dfs -- a burst of sparks that fly out, fall and fade, once a second
 System(Name="CheatSheet/NS_CheatSheetSparks", Root="Game")
 {
     Settings = {
