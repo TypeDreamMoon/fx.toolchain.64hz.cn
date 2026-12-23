@@ -1,16 +1,16 @@
 {
   "version": 2,
-  "status": "outdated",
-  "sourceHash": null,
+  "status": "current",
+  "sourceHash": "744c05571748bcdc0a3f0c2275d1e5b34456965bf314a4ece6a1ba2e3266a61d",
   "sourceRevision": "5e4cae18acfeb83320d28fa9f8a913089d2052a7",
   "sources": [
     {
       "path": "Docs/tools/editor-integration.md",
-      "alignedRevision": "6d590c5e6f77",
-      "alignedPage": "086b6175c32e",
-      "translationHash": "ebb1f1c1a84d74e06ab46b3262fb03132452fad5fb04183bc675bf8279012b00"
+      "alignedRevision": "5e4cae18acfe",
+      "alignedPage": "d6c32291bb04",
+      "translationHash": "d09984e28a48d0b6c1315972b331cc5a5e377f545562ee7fc000396bef6c1447"
     }
   ],
   "translationFile": "content/docs/tools/editor.md",
-  "translationHash": "11e3848025dbbdbbf3aa08d6e7b1d45547e5df6c2fae2ac3e8a93550266ef4a6"
+  "translationHash": "88c72575c52674375b555a0beed9ca5e178f4dd82b604e7f4f956ca2768a4f8d"
 }

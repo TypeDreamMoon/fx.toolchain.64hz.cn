@@ -5,7 +5,7 @@ description: "保存即重建、实时预览、批量重建闸门、两条硬规
 
 ## 保存即重建 [#save-to-rebuild]
 
-编辑器会监视每一个源码根目录（`DreamSource/FX/` 以及每个插件的源码根目录）。保存源码后它就会重建，生成的资产随之刷新。把这个资产留在 Niagara 编辑器中打开，它就是你的实时预览，无需任何配置成本。
+编辑器会监视每一个源码根目录（`DreamSource/FX/` 以及每个插件的源码根目录）。保存源码后，监视器会运行重建路径，计划已是最新的资产会被报告为最新，而不会写入包。把这个资产留在 Niagara 编辑器中打开，它就是你的实时预览，无需任何配置成本。
 
 构建失败时弹出的 toast 带有 **Open in VSCode** 链接，可直接跳转到出错的行和列。生成资产上的“此资产为生成内容”警告也带有指向其源文件的链接。
 
@@ -61,7 +61,7 @@ pwsh -File Plugins/DreamFX/.skill/ci.ps1
 在 VSCode 中编辑 `.dfs`（*Tools ▸ DreamFX ▸ Open DreamFX Workspace* 会为你设置好工作区）。补全和悬停提示来自模块索引 `DreamSource/FX/.dreamfx/index.db`；在引擎升级后或启用新的内容插件时，重新运行 `dfx.ps1 index`。
 
 ### 保存 [#save]
-保存即重建。Niagara 预览会刷新。若失败，toast 上的 **Open in VSCode** 链接会定位到对应行。
+保存会运行监视器。当前资产会被跳过而不写入包，而过期资产会重建，Niagara 预览会刷新。若失败，toast 上的 **Open in VSCode** 链接会定位到对应行。
 
 ### 检查 [#check]
 当输入名称不确定时，运行 `dfx.ps1 schema <Module> -Stack <Stack>`——它运行与构建相同的探测，因此由静态开关揭示的输入也会显示出来。
