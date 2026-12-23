@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "status": "current",
-  "sourceHash": "c0814a978df871be6325d9c7a5ae8bac9a4fae72613864a6867ac734d3d97e10",
-  "sourceRevision": "6d590c5e6f775fd46f19d872df0402eea97e8b8a",
+  "status": "outdated",
+  "sourceHash": null,
+  "sourceRevision": "5e4cae18acfeb83320d28fa9f8a913089d2052a7",
   "sources": [
     {
       "path": "Docs/tools/editor-integration.md",
@@ -12,5 +12,5 @@
     }
   ],
   "translationFile": "content/docs/tools/editor.md",
-  "translationHash": "1a0840007b23daaad264d68bb8e41efb50e5576562779b35035d873e42221703"
+  "translationHash": "11e3848025dbbdbbf3aa08d6e7b1d45547e5df6c2fae2ac3e8a93550266ef4a6"
 }

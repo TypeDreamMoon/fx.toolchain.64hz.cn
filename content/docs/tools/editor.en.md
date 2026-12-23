@@ -3,7 +3,7 @@ title: "Editor integration"
 description: "The Tools menu, the level toolbar, Content Browser actions, the Niagara editor toolbar, the toasts, the file watcher and the settings."
 ---
 
-> [DreamFX](https://github.com/TypeDreamMoon/DreamFX/blob/6d590c5e6f775fd46f19d872df0402eea97e8b8a/README.md) » **Editor integration**
+> [DreamFX](https://github.com/TypeDreamMoon/DreamFX/blob/5e4cae18acfeb83320d28fa9f8a913089d2052a7/README.md) » **Editor integration**
 
 Every place DreamFX attaches itself to the Unreal editor UI: the Tools menu, the Level Editor
 toolbar, the Content Browser asset context menus, and the Niagara system and script editor toolbars.
@@ -55,7 +55,7 @@ Added into the stock `GetAssetActions` section of the per-class asset context me
 ### System submenu
 
 `DreamFX.SystemActions` — label **DreamFX**, icon `Icons.Settings`. Its contents depend on whether
-the asset carries a DreamFX [provenance stamp](https://github.com/TypeDreamMoon/DreamFX/blob/6d590c5e6f775fd46f19d872df0402eea97e8b8a/README.md), because a generated asset and an
+the asset carries a DreamFX [provenance stamp](https://github.com/TypeDreamMoon/DreamFX/blob/5e4cae18acfeb83320d28fa9f8a913089d2052a7/README.md), because a generated asset and an
 imported one need opposite things.
 
 **Without provenance** (an asset DreamFX did not make), section `DreamFX.DecompileActions`,
@@ -163,8 +163,8 @@ carried a position all along; before this it only reached the log.
 ### Rebuild from Source
 
 Queues the source named in the asset's stamp into the same watcher queue a save uses, and drains the
-queue at once instead of after the debounce. So it is the same forced rebuild as a save, with the same
-toasts as *Rebuild DFX*, and it cannot succeed where saving the file would fail. It rebuilds in full, never incrementally, so it is
+queue at once instead of after the debounce. It is an explicit forced rebuild with the same toasts as
+*Rebuild DFX*, and it cannot succeed where saving the file would fail. It rebuilds in full, never incrementally, so it is
 also the way to get the reference answer for an asset that looks wrong after a save.
 
 A standalone script (`.dfm`) whose editor is open gets one more step. The Niagara script editor edits
@@ -175,6 +175,8 @@ prompt keeps the editor and skips the rebuild, with a toast saying so. A script 
 open is rebuilt without opening one. System editors work on the asset itself and are left open.
 
 ### Incremental build on save
+
+When the watcher receives a save event for a source whose generated asset is already up to date, it logs a skip and leaves the package untouched. Use **Rebuild DFX** or **Rebuild from Source** to force a rebuild.
 
 A save does not clear and rewrite the whole system. Each successful build stores a *plan digest* in the
 asset's package metadata (`DreamFX.PlanDigest`, next to the provenance stamp), and the watcher's next
