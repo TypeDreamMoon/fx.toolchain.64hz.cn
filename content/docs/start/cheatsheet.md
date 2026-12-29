@@ -3,7 +3,7 @@ title: "DreamFXLang 速查表"
 description: "DreamFXLang 速查表"
 ---
 
-一页讲完整门语言：三种文件类型、系统的形态、值的写法，以及最耗时的那些错误。本页中的完整系统由插件的 gate 构建。要了解某一行背后的规则，请阅读[语言参考](/docs/language/overview)；要查某个代码，请阅读[诊断](/docs/plugin/diagnostics/readme)，或同样数据的 JSON 版本[`diagnostics/codes.json`](https://github.com/TypeDreamMoon/DreamFX/blob/c73d916438d88434dbc40ade0a3e6a32845ada30/Docs/diagnostics/codes.json)。
+一页讲完整门语言：三种文件类型、系统的形态、值的写法，以及最耗时的那些错误。本页中的完整系统由插件的 gate 构建。要了解某一行背后的规则，请阅读[语言参考](/docs/language/overview)；要查某个代码，请阅读[诊断](/docs/plugin/diagnostics/readme)，或同样数据的 JSON 版本[`diagnostics/codes.json`](https://github.com/TypeDreamMoon/DreamFX/blob/1570188e52b2f44666724ccc55b45e78f5d5bbc9/Docs/diagnostics/codes.json)。
 
 DreamFXLang 不是 HLSL、C++ 或任何其他 Niagara 工具的语法。**模块输入名来自真实资产**：在调用模块之前先运行 `dfx.ps1 schema <Module>`（或在编辑器中查看该模块）。
 

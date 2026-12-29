@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repository": "TypeDreamMoon/DreamFX",
-  "revision": "c73d916438d88434dbc40ade0a3e6a32845ada30",
+  "revision": "1570188e52b2f44666724ccc55b45e78f5d5bbc9",
   "workingTree": false,
   "translationSnapshotHash": "1605c8af3c6abba4382438c9fbb69db064f1f8d3962320ac2cdc4f583515e037",
   "pages": {
@@ -50,39 +50,40 @@
       }
     },
     "diagnostics/dfx2xxx": {
-      "hash": "2a30e895a3c5ad3f469c49ae1735ded243b32d9bf86093c6e13458b8ea529fc8",
-      "revision": "15f17c4697f61353be28a9829eacd179311756b6",
+      "hash": "daee1a29349b3049a413e9c43208e9b2acfc4f86396236aadb030cf76acc2c0e",
+      "revision": "1570188e52b2f44666724ccc55b45e78f5d5bbc9",
       "output": "content/docs/diagnostics/dfx2xxx.en.md",
-      "outputHash": "3860f2d1598b66522bbc22b80d965989fbffa3df9668c1180d68e40b6269580d",
+      "outputHash": "a5ace62a53f46a77e4aa6cbdca8a80adc9d300c6394405152bc013cd1a721502",
       "locale": "en",
       "format": "md",
       "title": "DFX2xxx — Lexer and syntax",
       "sources": [
         {
           "path": "Docs/diagnostics/DFX2xxx.md",
-          "hash": "6f0f7a3cd49601ff9f8bb45bfb460ba48ad126680e2a2e57e78a470caa787501"
+          "hash": "7df66b1aa7acead9222474dfc0e2b8c20954644832accebff4037233ec0f5079"
         }
       ],
       "translation": {
-        "status": "current",
+        "status": "outdated",
         "output": "content/docs/diagnostics/dfx2xxx.md",
         "record": "docs-sync/translations/diagnostics/dfx2xxx.json",
+        "pending": 1,
         "outputHash": "7e853db104762c4518fced5661f3f6db26dd6034b2e6702ee39a756c94c6c993",
         "bodyHash": "0ac15e40b1cfdabbfefcc4a7a097b155aaabb076627b0a16d0f92b61d40a7c7e"
       }
     },
     "diagnostics/dfx3xxx": {
-      "hash": "c513d7a6f5cd575facfb9dd65dd9efbb19efd76b82e3640cb26c56a14baa825f",
-      "revision": "6d590c5e6f775fd46f19d872df0402eea97e8b8a",
+      "hash": "7126d021a36674788a52035471aad0dc2f4de5af910f6cabdbd1e5f8649bb614",
+      "revision": "1570188e52b2f44666724ccc55b45e78f5d5bbc9",
       "output": "content/docs/diagnostics/dfx3xxx.en.md",
-      "outputHash": "be311b1829de03250050c1b433a383e5fcf93e97025834e6540727169bcfec7a",
+      "outputHash": "22ab893aa3078ad2437dc490897ff01b4f3c346ed6b418178abfb2924cff05e5",
       "locale": "en",
       "format": "md",
       "title": "DFX3xxx — Declarations and document structure",
       "sources": [
         {
           "path": "Docs/diagnostics/DFX3xxx.md",
-          "hash": "be9c498672127dab027dcc22f105f792041bcb7328da51b830f8a80a8112e01a"
+          "hash": "69a7039701e91974db3bc3f8a8e95571ea27e734b5ff2f12d5be0661beed7d30"
         },
         {
           "path": "Docs/diagnostics/history/DFX3045.md",
@@ -90,47 +91,49 @@
         }
       ],
       "translation": {
-        "status": "current",
+        "status": "outdated",
         "output": "content/docs/diagnostics/dfx3xxx.md",
         "record": "docs-sync/translations/diagnostics/dfx3xxx.json",
+        "pending": 20,
         "outputHash": "b1a66b891e39a66fa5bb5a81667ee355cf819479c665f317ddc58b9ebc72528c",
         "bodyHash": "b51d6eef8ad11be5986d2e77d6a5706059f4ca92627def6f307b089ce37929bd"
       }
     },
     "diagnostics/dfx4xxx": {
-      "hash": "633e25ac1c5f8620510fc593e8d7a001b5fcd024a72fcd62ae22488afc595607",
-      "revision": "15f17c4697f61353be28a9829eacd179311756b6",
+      "hash": "48a5a13cbb4bfd9e4877ebdd57812cf095b65bd60fad34be961d3745c22e5320",
+      "revision": "1570188e52b2f44666724ccc55b45e78f5d5bbc9",
       "output": "content/docs/diagnostics/dfx4xxx.en.md",
-      "outputHash": "9412dee5bc4689361854c3a0d4b8a0bd76ecef8d77c49ff7990ffb17705d69f0",
+      "outputHash": "04ebcf2ef918593a7b9e5aeddecb13d1feaae13ff7906d1f962f43d25484d845",
       "locale": "en",
       "format": "md",
       "title": "DFX4xxx — Values, types and expressions",
       "sources": [
         {
           "path": "Docs/diagnostics/DFX4xxx.md",
-          "hash": "bfcd0ef434498223e10c893cfa9dccf3a9e6b3c160334241bf94f97602c99d64"
+          "hash": "91d299905f5aec691bced19ff87c068a99726e06773cf3c63e0b38e702304ecc"
         }
       ],
       "translation": {
-        "status": "current",
+        "status": "outdated",
         "output": "content/docs/diagnostics/dfx4xxx.md",
         "record": "docs-sync/translations/diagnostics/dfx4xxx.json",
+        "pending": 10,
         "outputHash": "161b59544c137858f7aaf34eb863e69a4d50cd5486de5de44e98503a2655355b",
         "bodyHash": "06bbea0b41b0109f9c9044fae81540aa017e9a6abf19c536f640e2e8895b1cee"
       }
     },
     "diagnostics/dfx5xxx": {
-      "hash": "46cedfd6fa643d28ab05df8aea73d32322308342bea207607a4e7ebd8084e541",
-      "revision": "15f17c4697f61353be28a9829eacd179311756b6",
+      "hash": "cc99b13316d7a585f3177117601fe2d1fd81d96fd77ce176e11e1a2926a3988b",
+      "revision": "1570188e52b2f44666724ccc55b45e78f5d5bbc9",
       "output": "content/docs/diagnostics/dfx5xxx.en.md",
-      "outputHash": "a3c0f62453791b817dcca0fe18cc7efd8f201db10aa72e940a3e0820b6aef71e",
+      "outputHash": "96461cc40936b810ef880bb0502508e8d056b8ad4296e18b8c0aeeae68171466",
       "locale": "en",
       "format": "md",
       "title": "DFX5xxx — Generation and asset writing",
       "sources": [
         {
           "path": "Docs/diagnostics/DFX5xxx.md",
-          "hash": "ef423ea8646fa1fab0987d7c1ece990ecad4da371e9052b579ed1f1522cc1146"
+          "hash": "70c284a8e0a286880b47850f4fc70d9c5459815c965e62852d930aa89422fc18"
         },
         {
           "path": "Docs/diagnostics/history/DFX5099.md",
@@ -142,75 +145,79 @@
         }
       ],
       "translation": {
-        "status": "current",
+        "status": "outdated",
         "output": "content/docs/diagnostics/dfx5xxx.md",
         "record": "docs-sync/translations/diagnostics/dfx5xxx.json",
+        "pending": 16,
         "outputHash": "333ec3ab48e5deb42b5462de1bb83a59f16b2ace2228ef1e5e82d18abfc5496d",
         "bodyHash": "48ef04e330b6ba1af48c948858325d66fca8ec121353f7b168e7421deef3ab97"
       }
     },
     "diagnostics/dfx6xxx": {
-      "hash": "52ebad7adbae160f9882857a96230f9e0dbe2502f710412c48c9fb2f48604724",
-      "revision": "15f17c4697f61353be28a9829eacd179311756b6",
+      "hash": "28ddf50f13bf14727a3813eab9e93fadad1b587a06660a7b6c14731939f9a7a1",
+      "revision": "1570188e52b2f44666724ccc55b45e78f5d5bbc9",
       "output": "content/docs/diagnostics/dfx6xxx.en.md",
-      "outputHash": "22308730312aeda51715de815376a18993b380998f07969fae8d5a2edd51faef",
+      "outputHash": "2b453e2d4ad973d68f3a459e25782771111943cbe4f76815c06cd145ceffd989",
       "locale": "en",
       "format": "md",
       "title": "DFX6xxx — Niagara compilation",
       "sources": [
         {
           "path": "Docs/diagnostics/DFX6xxx.md",
-          "hash": "d56b50ed23e9f36a8f3e07b4cd3bf8549caf349ceaa0ec4f6c6faec0ef48ca53"
+          "hash": "4a1ce1bce07719766a2601b622a21d9255719b384bb768538f79aa238d410cc5"
         }
       ],
       "translation": {
-        "status": "current",
+        "status": "outdated",
         "output": "content/docs/diagnostics/dfx6xxx.md",
         "record": "docs-sync/translations/diagnostics/dfx6xxx.json",
+        "pending": 7,
         "outputHash": "ca383d5b42603a0d87488e624e40ff687f66a94f8f226d3e9f560d68eddad8bf",
         "bodyHash": "6758fb9375a61ff38a3c7d3a926f049f296084152628edb8f40949b7a26fe343"
       }
     },
     "diagnostics/dfx7xxx": {
-      "hash": "045cf47837ea53f741c48e8d5c389f9b65edf5ee20c7e4af77b1a7dd9fa1c406",
-      "revision": "15f17c4697f61353be28a9829eacd179311756b6",
+      "hash": "6770e95568c52047a1578aefdaeb2be370f4bc7a1f1d513f2e76176b49655695",
+      "revision": "1570188e52b2f44666724ccc55b45e78f5d5bbc9",
       "output": "content/docs/diagnostics/dfx7xxx.en.md",
-      "outputHash": "efcd3a84a9937a23d0038bd80c3735c0b419f1c4922afa1d6286b8b53c0a0b01",
+      "outputHash": "ff808039c72f4f88aa3c98f8bfa9771c76068e19d11642e4ee1e3a65348ea707",
       "locale": "en",
       "format": "md",
       "title": "DFX7xxx — Provenance, drift and lint",
       "sources": [
         {
           "path": "Docs/diagnostics/DFX7xxx.md",
-          "hash": "316c3876c04b1987e9088305965d60160aec145c04517f609f1030e0d3855fbe"
+          "hash": "f54830510adf2a24ce817c08e3186f00c49e434f7076b7bcc3af16601cf83ed6"
         }
       ],
       "translation": {
-        "status": "current",
+        "status": "outdated",
         "output": "content/docs/diagnostics/dfx7xxx.md",
         "record": "docs-sync/translations/diagnostics/dfx7xxx.json",
+        "pending": 6,
         "outputHash": "e4351d3f16f539119d416b426a8ffe9e1d037b244d47d96932168157829c9f55",
         "bodyHash": "362ba29cf1cc5014eb986b1184c2fd3c895605a853e82bed7500c44f46d14984"
       }
     },
     "diagnostics/dfx8xxx": {
-      "hash": "5e617cd49c3dee73e2d115669ee01e213bf960ea5637660cfd456e8c1b30ffba",
-      "revision": "6d590c5e6f775fd46f19d872df0402eea97e8b8a",
+      "hash": "10caf561129735ef7b1250bd7f5f0eafc0585b147596986ae2ff89edfa095a20",
+      "revision": "1570188e52b2f44666724ccc55b45e78f5d5bbc9",
       "output": "content/docs/diagnostics/dfx8xxx.en.md",
-      "outputHash": "1f7700e20f458e314e8538bd1368088604685e9d7f19bbdf9a9e3d1292b3f93e",
+      "outputHash": "b5491d5e1993b6627c748dea9bd21ed3eabdc42f54aabe3cfc42ed9143a2e8a9",
       "locale": "en",
       "format": "md",
       "title": "DFX8xxx — Decompiler",
       "sources": [
         {
           "path": "Docs/diagnostics/DFX8xxx.md",
-          "hash": "b08a1e53b46d02d5d1132f8b439621735c57ce9e1e189c0215ea6087b07c3b78"
+          "hash": "f28bb864f1d4d2f5240b26b00fc35413afc3ca3e4595448d2b8f960084b5bdb3"
         }
       ],
       "translation": {
-        "status": "current",
+        "status": "outdated",
         "output": "content/docs/diagnostics/dfx8xxx.md",
         "record": "docs-sync/translations/diagnostics/dfx8xxx.json",
+        "pending": 2,
         "outputHash": "1816cadbe84e6a7da41e488777454a21f048fe3a8a9ca2ff47150031b9bc6b9f",
         "bodyHash": "d9cc95ea395e1ca5aab5e47ab7c67b92e8d80605a625906c8b77d3bd0c0b07b0"
       }
@@ -541,8 +548,8 @@
         "status": "current",
         "output": "content/docs/start/cheatsheet.md",
         "record": "docs-sync/translations/start/cheatsheet.json",
-        "outputHash": "99232ef28fe7db2c515cea93a241e348704437714dadd822c35b8c354422c671",
-        "bodyHash": "a962a74f858fab673985911a3f13d21e04af101a9a0bd311c7f215dcb2d89c84"
+        "outputHash": "41e9ec0be1b5a0289f8eab76d871667ccf8e76724ac3b5dce3ce03116d4205bc",
+        "bodyHash": "aaf603173b21cc3c5e7bf916652b9c577ded72b2f09c78fcd385ca29d5e242e2"
       }
     },
     "start/about": {
@@ -717,8 +724,8 @@
         "status": "current",
         "output": "content/docs/tools/editor.md",
         "record": "docs-sync/translations/tools/editor.json",
-        "outputHash": "88c72575c52674375b555a0beed9ca5e178f4dd82b604e7f4f956ca2768a4f8d",
-        "bodyHash": "1e02999ddd65683795eb9d481e95826649ac6e05380c41b617ae0ea4742c8d2a"
+        "outputHash": "d40f5bb2487b2e2d8945a0af31dddad2db27c9ea27192d526de3a1d7b971418e",
+        "bodyHash": "b5a887d2ee56e6c6117109c01d747cb7fd8aa736824f20c034b9073ee44a4ab8"
       }
     },
     "tools/scripting": {
@@ -832,39 +839,40 @@
       }
     },
     "plugin/diagnostics/dfx2xxx": {
-      "hash": "978c17e62fb05b5e934189a589a4892188c51f3124cc7ddaa94795e5ef21cd01",
-      "revision": "15f17c4697f61353be28a9829eacd179311756b6",
+      "hash": "af5a4ce20d6de188373153d6c7769421212f3e0236cac0a8cfeeef822540ff5d",
+      "revision": "1570188e52b2f44666724ccc55b45e78f5d5bbc9",
       "output": "content/docs/plugin/diagnostics/dfx2xxx.en.md",
-      "outputHash": "bbb32d1cf20706247870a504c5e6f62527765ae80149adba370d950bfae4ea73",
+      "outputHash": "43aadb73ad29009fd67ff137fd3f91ae30f0e80c3d1a358e189068322625a451",
       "locale": "en",
       "format": "md",
       "title": "DFX2000",
       "sources": [
         {
           "path": "Docs/diagnostics/DFX2xxx.md",
-          "hash": "6f0f7a3cd49601ff9f8bb45bfb460ba48ad126680e2a2e57e78a470caa787501"
+          "hash": "7df66b1aa7acead9222474dfc0e2b8c20954644832accebff4037233ec0f5079"
         }
       ],
       "translation": {
-        "status": "current",
+        "status": "outdated",
         "output": "content/docs/plugin/diagnostics/dfx2xxx.md",
         "record": "docs-sync/translations/plugin/diagnostics/dfx2xxx.json",
+        "pending": 1,
         "outputHash": "7e853db104762c4518fced5661f3f6db26dd6034b2e6702ee39a756c94c6c993",
         "bodyHash": "0ac15e40b1cfdabbfefcc4a7a097b155aaabb076627b0a16d0f92b61d40a7c7e"
       }
     },
     "plugin/diagnostics/dfx3xxx": {
-      "hash": "2ef09163015015881463a357b30608d9c2397d2b11c1c83d64c54991293f1879",
-      "revision": "6d590c5e6f775fd46f19d872df0402eea97e8b8a",
+      "hash": "87d9d86cafff1dbfa21455a4f34e6cbd2d9d4333985296c8eca1f8d659acbe52",
+      "revision": "1570188e52b2f44666724ccc55b45e78f5d5bbc9",
       "output": "content/docs/plugin/diagnostics/dfx3xxx.en.md",
-      "outputHash": "bcd1bb19c0d75a9420b6d886b42e4bb55d3804dcfeebd1dbb37910f9e8b18ed4",
+      "outputHash": "2ea0a4b976a6188cb34a792db4c02c05a4a698c011bc60e7d26ea3e9d1cf5d15",
       "locale": "en",
       "format": "md",
       "title": "DFX3000",
       "sources": [
         {
           "path": "Docs/diagnostics/DFX3xxx.md",
-          "hash": "be9c498672127dab027dcc22f105f792041bcb7328da51b830f8a80a8112e01a"
+          "hash": "69a7039701e91974db3bc3f8a8e95571ea27e734b5ff2f12d5be0661beed7d30"
         },
         {
           "path": "Docs/diagnostics/history/DFX3045.md",
@@ -872,47 +880,49 @@
         }
       ],
       "translation": {
-        "status": "current",
+        "status": "outdated",
         "output": "content/docs/plugin/diagnostics/dfx3xxx.md",
         "record": "docs-sync/translations/plugin/diagnostics/dfx3xxx.json",
+        "pending": 20,
         "outputHash": "b1a66b891e39a66fa5bb5a81667ee355cf819479c665f317ddc58b9ebc72528c",
         "bodyHash": "b51d6eef8ad11be5986d2e77d6a5706059f4ca92627def6f307b089ce37929bd"
       }
     },
     "plugin/diagnostics/dfx4xxx": {
-      "hash": "961ca54662c53096728bcd64a7a9d264c2456bbd28458ca9bce14a61c5f38f7f",
-      "revision": "15f17c4697f61353be28a9829eacd179311756b6",
+      "hash": "706b5459b9dfee5c2d569c603de9e902ce665bafb543c1ffba91b77d237884a0",
+      "revision": "1570188e52b2f44666724ccc55b45e78f5d5bbc9",
       "output": "content/docs/plugin/diagnostics/dfx4xxx.en.md",
-      "outputHash": "813ab484867f6ad2b938f22690a09f6e74cb209b91e50e0a77ffe58482573da6",
+      "outputHash": "aa5c469fe4da8aed3560e32da985e9cffd81b3379578ccdd1b3ed80ceaff5e4f",
       "locale": "en",
       "format": "md",
       "title": "DFX4001",
       "sources": [
         {
           "path": "Docs/diagnostics/DFX4xxx.md",
-          "hash": "bfcd0ef434498223e10c893cfa9dccf3a9e6b3c160334241bf94f97602c99d64"
+          "hash": "91d299905f5aec691bced19ff87c068a99726e06773cf3c63e0b38e702304ecc"
         }
       ],
       "translation": {
-        "status": "current",
+        "status": "outdated",
         "output": "content/docs/plugin/diagnostics/dfx4xxx.md",
         "record": "docs-sync/translations/plugin/diagnostics/dfx4xxx.json",
+        "pending": 10,
         "outputHash": "161b59544c137858f7aaf34eb863e69a4d50cd5486de5de44e98503a2655355b",
         "bodyHash": "06bbea0b41b0109f9c9044fae81540aa017e9a6abf19c536f640e2e8895b1cee"
       }
     },
     "plugin/diagnostics/dfx5xxx": {
-      "hash": "4b8a0fad0bbc5bf1ed5617788c98710afa44adb34b2bf350747601149fb048ea",
-      "revision": "15f17c4697f61353be28a9829eacd179311756b6",
+      "hash": "750414d4702026a3d058f7673359a519ff7ecd6b2e003c0f98cedb31e4459d39",
+      "revision": "1570188e52b2f44666724ccc55b45e78f5d5bbc9",
       "output": "content/docs/plugin/diagnostics/dfx5xxx.en.md",
-      "outputHash": "e84381bdd23703e2c8382f60ea080a4f67f148f11f36a53da93bedbeb7862819",
+      "outputHash": "12cd1461e33770f3e327c2ed931cdb19dcb249ba5d957e2d919c0b9a3c4c5a4a",
       "locale": "en",
       "format": "md",
       "title": "DFX5001",
       "sources": [
         {
           "path": "Docs/diagnostics/DFX5xxx.md",
-          "hash": "ef423ea8646fa1fab0987d7c1ece990ecad4da371e9052b579ed1f1522cc1146"
+          "hash": "70c284a8e0a286880b47850f4fc70d9c5459815c965e62852d930aa89422fc18"
         },
         {
           "path": "Docs/diagnostics/history/DFX5099.md",
@@ -924,75 +934,79 @@
         }
       ],
       "translation": {
-        "status": "current",
+        "status": "outdated",
         "output": "content/docs/plugin/diagnostics/dfx5xxx.md",
         "record": "docs-sync/translations/plugin/diagnostics/dfx5xxx.json",
+        "pending": 16,
         "outputHash": "333ec3ab48e5deb42b5462de1bb83a59f16b2ace2228ef1e5e82d18abfc5496d",
         "bodyHash": "48ef04e330b6ba1af48c948858325d66fca8ec121353f7b168e7421deef3ab97"
       }
     },
     "plugin/diagnostics/dfx6xxx": {
-      "hash": "d82ad8a055ee126075e680576f75373b8ed3abdd9cdb25b948b1b01694c81cbd",
-      "revision": "15f17c4697f61353be28a9829eacd179311756b6",
+      "hash": "ed6e3a6e53d2acced7e8d12280b2043bd69d9aa81aebb3a2a4f9d4b6025a0db7",
+      "revision": "1570188e52b2f44666724ccc55b45e78f5d5bbc9",
       "output": "content/docs/plugin/diagnostics/dfx6xxx.en.md",
-      "outputHash": "daece84a2c29225389601c3f7b1243a033d72c2eba9b3166b99dd7f9d449fa5a",
+      "outputHash": "247f6363864638928a0cff1860104291f38af0d41d7e372e95ce39a217127658",
       "locale": "en",
       "format": "md",
       "title": "DFX6001",
       "sources": [
         {
           "path": "Docs/diagnostics/DFX6xxx.md",
-          "hash": "d56b50ed23e9f36a8f3e07b4cd3bf8549caf349ceaa0ec4f6c6faec0ef48ca53"
+          "hash": "4a1ce1bce07719766a2601b622a21d9255719b384bb768538f79aa238d410cc5"
         }
       ],
       "translation": {
-        "status": "current",
+        "status": "outdated",
         "output": "content/docs/plugin/diagnostics/dfx6xxx.md",
         "record": "docs-sync/translations/plugin/diagnostics/dfx6xxx.json",
+        "pending": 7,
         "outputHash": "ca383d5b42603a0d87488e624e40ff687f66a94f8f226d3e9f560d68eddad8bf",
         "bodyHash": "6758fb9375a61ff38a3c7d3a926f049f296084152628edb8f40949b7a26fe343"
       }
     },
     "plugin/diagnostics/dfx7xxx": {
-      "hash": "d731df0f8de76cda8859a77efab0edfd7bf84e577d501cbd5eff5ee15f581b03",
-      "revision": "15f17c4697f61353be28a9829eacd179311756b6",
+      "hash": "0ebf98b0995b9fe19ecb6a542f3dff9c6b404fb95de1adc28edd7cbfcce55d97",
+      "revision": "1570188e52b2f44666724ccc55b45e78f5d5bbc9",
       "output": "content/docs/plugin/diagnostics/dfx7xxx.en.md",
-      "outputHash": "0ac92967a01d3457638da55af4dc1e7ba5f1b50751bf5f5348666e01914cbf8a",
+      "outputHash": "96445f02bec51b7e04f80d00ff74332c27ce9a1f850cb4f035e0329aff3dd958",
       "locale": "en",
       "format": "md",
       "title": "DFX7001",
       "sources": [
         {
           "path": "Docs/diagnostics/DFX7xxx.md",
-          "hash": "316c3876c04b1987e9088305965d60160aec145c04517f609f1030e0d3855fbe"
+          "hash": "f54830510adf2a24ce817c08e3186f00c49e434f7076b7bcc3af16601cf83ed6"
         }
       ],
       "translation": {
-        "status": "current",
+        "status": "outdated",
         "output": "content/docs/plugin/diagnostics/dfx7xxx.md",
         "record": "docs-sync/translations/plugin/diagnostics/dfx7xxx.json",
+        "pending": 6,
         "outputHash": "e4351d3f16f539119d416b426a8ffe9e1d037b244d47d96932168157829c9f55",
         "bodyHash": "362ba29cf1cc5014eb986b1184c2fd3c895605a853e82bed7500c44f46d14984"
       }
     },
     "plugin/diagnostics/dfx8xxx": {
-      "hash": "dc6508817e61614cedebe9b3a9687fb6b1f156fb1b7eec900d29ab91ac17ff51",
-      "revision": "6d590c5e6f775fd46f19d872df0402eea97e8b8a",
+      "hash": "7a2d54a1b1ef25b60df1dff44733644f3f99172ce557f99b2e34b56b30f35cf5",
+      "revision": "1570188e52b2f44666724ccc55b45e78f5d5bbc9",
       "output": "content/docs/plugin/diagnostics/dfx8xxx.en.md",
-      "outputHash": "4bd1263876419136528a0ba13be5ad83da5e9f148cb698bd514f3763f3cb132c",
+      "outputHash": "a4a92d4c535a4037eb7113081f13d7447b8fb0eb87295fa71523963f371ff86c",
       "locale": "en",
       "format": "md",
       "title": "DFX8000",
       "sources": [
         {
           "path": "Docs/diagnostics/DFX8xxx.md",
-          "hash": "b08a1e53b46d02d5d1132f8b439621735c57ce9e1e189c0215ea6087b07c3b78"
+          "hash": "f28bb864f1d4d2f5240b26b00fc35413afc3ca3e4595448d2b8f960084b5bdb3"
         }
       ],
       "translation": {
-        "status": "current",
+        "status": "outdated",
         "output": "content/docs/plugin/diagnostics/dfx8xxx.md",
         "record": "docs-sync/translations/plugin/diagnostics/dfx8xxx.json",
+        "pending": 2,
         "outputHash": "1816cadbe84e6a7da41e488777454a21f048fe3a8a9ca2ff47150031b9bc6b9f",
         "bodyHash": "d9cc95ea395e1ca5aab5e47ab7c67b92e8d80605a625906c8b77d3bd0c0b07b0"
       }
@@ -1037,8 +1051,8 @@
         "status": "current",
         "output": "content/docs/plugin/getting-started.md",
         "record": "docs-sync/translations/plugin/getting-started.json",
-        "outputHash": "7b0777142ea9b99a71359659c6ed98973d1f5933183d1be54a09a839e00d3719",
-        "bodyHash": "dd080333d75a0d1bb45dd36897a847455ef16690aae5b451e6b2ccabca8038ed"
+        "outputHash": "910eff43c7f604bd4c39c431d184f92366f3da6f44150b93bf8b8552c259d1b9",
+        "bodyHash": "4afe8d342c5fadfa9af7b4ba104be23a841d16ada9bc2b66dc69c1dad88debff"
       }
     },
     "plugin/language/native-emitter-inheritance": {
@@ -1147,8 +1161,8 @@
         "status": "current",
         "output": "content/docs/plugin/tools/incremental-build-reference.md",
         "record": "docs-sync/translations/plugin/tools/incremental-build-reference.json",
-        "outputHash": "8f91569ccce35771d1245c378eb20ef6c6f49dc20123d8e18c7b6763c8ce4085",
-        "bodyHash": "114328c334629fe3457facc2b53e4973df56d8ae5f020680da02d9205c025311"
+        "outputHash": "55e5062f29098aabcba012d1784fe38d1580a6be1d6390b91ea9136ecb001d51",
+        "bodyHash": "263a8ff1acf11f1ba1ad82648176e3f575b18460fcb7cbf40d9b8a123d1175a4"
       }
     },
     "plugin/tools/pull": {
@@ -1220,7 +1234,7 @@
   },
   "published": {
     "public/diagnostics.json": "4e97c65a76411a5e471a2f73843e4fa4b768b5e04b285661a94be1c4cacf9158",
-    "public/llms-full.txt": "54492f0e038857972b15b100af0f84617e11801c518a63641a0430a9dae81acb",
+    "public/llms-full.txt": "684dd7ebceb7e2656597ecdb48682ac8109e8801d6dd405d8c0c86d63ca71234",
     "public/llms.txt": "b261dfa0a18a45643b48c21ea219c4d31e51ae6d1d623db0706b9cbd8919f5a5"
   }
 }
