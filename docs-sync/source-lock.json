@@ -1,9 +1,9 @@
 {
   "version": 1,
   "repository": "TypeDreamMoon/DreamFX",
-  "revision": "1570188e52b2f44666724ccc55b45e78f5d5bbc9",
+  "revision": "48d945c5ba785b962d59050a621bc739ba229c27",
   "workingTree": false,
-  "translationSnapshotHash": "1605c8af3c6abba4382438c9fbb69db064f1f8d3962320ac2cdc4f583515e037",
+  "translationSnapshotHash": "151f1a3db5321287e83bc3db47cf443d7568099ac15263d98ba1660ae5eac943",
   "pages": {
     "changelog/index": {
       "hash": "c1dad62ffab3e8dbf3cc99e290d47c875a58a53a0a5882a2de1c2fd76a265757",
@@ -64,12 +64,11 @@
         }
       ],
       "translation": {
-        "status": "outdated",
+        "status": "current",
         "output": "content/docs/diagnostics/dfx2xxx.md",
         "record": "docs-sync/translations/diagnostics/dfx2xxx.json",
-        "pending": 1,
-        "outputHash": "7e853db104762c4518fced5661f3f6db26dd6034b2e6702ee39a756c94c6c993",
-        "bodyHash": "0ac15e40b1cfdabbfefcc4a7a097b155aaabb076627b0a16d0f92b61d40a7c7e"
+        "outputHash": "5f986fabf427e5080643003a539d64bf3344db782e5575db9448f7c45115f249",
+        "bodyHash": "97cc4a1d0c0ef06bc9d912e7b51b537cea44eef6e365bff3d9ed7659b5d67628"
       }
     },
     "diagnostics/dfx3xxx": {
@@ -91,12 +90,11 @@
         }
       ],
       "translation": {
-        "status": "outdated",
+        "status": "current",
         "output": "content/docs/diagnostics/dfx3xxx.md",
         "record": "docs-sync/translations/diagnostics/dfx3xxx.json",
-        "pending": 20,
-        "outputHash": "b1a66b891e39a66fa5bb5a81667ee355cf819479c665f317ddc58b9ebc72528c",
-        "bodyHash": "b51d6eef8ad11be5986d2e77d6a5706059f4ca92627def6f307b089ce37929bd"
+        "outputHash": "86b76961fbdc271c179a5bd8eb520ca733b2b65c269754fb36b2aa5cce03e1d5",
+        "bodyHash": "2d47289357254afa9360145a544967067a73c887909c58ebcdef02d68faf88b6"
       }
     },
     "diagnostics/dfx4xxx": {
@@ -114,12 +112,11 @@
         }
       ],
       "translation": {
-        "status": "outdated",
+        "status": "current",
         "output": "content/docs/diagnostics/dfx4xxx.md",
         "record": "docs-sync/translations/diagnostics/dfx4xxx.json",
-        "pending": 10,
-        "outputHash": "161b59544c137858f7aaf34eb863e69a4d50cd5486de5de44e98503a2655355b",
-        "bodyHash": "06bbea0b41b0109f9c9044fae81540aa017e9a6abf19c536f640e2e8895b1cee"
+        "outputHash": "4de1223b8d65d1fbdcbb96277c9a18f008b7cdc051a2530df7019430644306d1",
+        "bodyHash": "324648feec6d24a74cd6779bb34328ac05b951c3ada36409b51343a97c3620e7"
       }
     },
     "diagnostics/dfx5xxx": {
@@ -145,12 +142,11 @@
         }
       ],
       "translation": {
-        "status": "outdated",
+        "status": "current",
         "output": "content/docs/diagnostics/dfx5xxx.md",
         "record": "docs-sync/translations/diagnostics/dfx5xxx.json",
-        "pending": 16,
-        "outputHash": "333ec3ab48e5deb42b5462de1bb83a59f16b2ace2228ef1e5e82d18abfc5496d",
-        "bodyHash": "48ef04e330b6ba1af48c948858325d66fca8ec121353f7b168e7421deef3ab97"
+        "outputHash": "3e640479af0c5808e26a88d0d26fd4002a9dcdedb713c5af0942f36007ebc2b0",
+        "bodyHash": "1b2b2ac578123b74275313220160431c98b3d2067f7be49ea6af7aaf51a70cc6"
       }
     },
     "diagnostics/dfx6xxx": {
@@ -168,12 +164,11 @@
         }
       ],
       "translation": {
-        "status": "outdated",
+        "status": "current",
         "output": "content/docs/diagnostics/dfx6xxx.md",
         "record": "docs-sync/translations/diagnostics/dfx6xxx.json",
-        "pending": 7,
-        "outputHash": "ca383d5b42603a0d87488e624e40ff687f66a94f8f226d3e9f560d68eddad8bf",
-        "bodyHash": "6758fb9375a61ff38a3c7d3a926f049f296084152628edb8f40949b7a26fe343"
+        "outputHash": "1cbf9678eff80c0eac00c114b5e21563499de0438cec78e6548580eaf415a254",
+        "bodyHash": "6d3ed057ebebf139996343cf10a257c2f6918f4b7619f599962deae6a4bf83f3"
       }
     },
     "diagnostics/dfx7xxx": {
@@ -191,12 +186,11 @@
         }
       ],
       "translation": {
-        "status": "outdated",
+        "status": "current",
         "output": "content/docs/diagnostics/dfx7xxx.md",
         "record": "docs-sync/translations/diagnostics/dfx7xxx.json",
-        "pending": 6,
-        "outputHash": "e4351d3f16f539119d416b426a8ffe9e1d037b244d47d96932168157829c9f55",
-        "bodyHash": "362ba29cf1cc5014eb986b1184c2fd3c895605a853e82bed7500c44f46d14984"
+        "outputHash": "b567f6b6a1d70ab60f3aaddd5a853c400f18606a780ee38009d76c4605fb7210",
+        "bodyHash": "a4807cba297076c51b0c50bfb10eba92fe87ce78b9eb5422891f10c8e1518e41"
       }
     },
     "diagnostics/dfx8xxx": {
@@ -214,12 +208,11 @@
         }
       ],
       "translation": {
-        "status": "outdated",
+        "status": "current",
         "output": "content/docs/diagnostics/dfx8xxx.md",
         "record": "docs-sync/translations/diagnostics/dfx8xxx.json",
-        "pending": 2,
-        "outputHash": "1816cadbe84e6a7da41e488777454a21f048fe3a8a9ca2ff47150031b9bc6b9f",
-        "bodyHash": "d9cc95ea395e1ca5aab5e47ab7c67b92e8d80605a625906c8b77d3bd0c0b07b0"
+        "outputHash": "e1bb1f1a9a5d784f824acbef9a1eec6e5a7846771d3dcec413fc6047ed8594a8",
+        "bodyHash": "603ff6e69ca2d232c23031c05367f9fbf2329d37b6eeecc4fab8df03a9a5aadd"
       }
     },
     "diagnostics/index": {
@@ -548,8 +541,8 @@
         "status": "current",
         "output": "content/docs/start/cheatsheet.md",
         "record": "docs-sync/translations/start/cheatsheet.json",
-        "outputHash": "41e9ec0be1b5a0289f8eab76d871667ccf8e76724ac3b5dce3ce03116d4205bc",
-        "bodyHash": "aaf603173b21cc3c5e7bf916652b9c577ded72b2f09c78fcd385ca29d5e242e2"
+        "outputHash": "fd1f6c15f87ccabb5eabc54e94005668f03a8811a50d63577f367b299f997440",
+        "bodyHash": "a57830fa7371f969c73050ab2da594e1748f8240938d45538535690d21e72e3b"
       }
     },
     "start/about": {
@@ -724,8 +717,8 @@
         "status": "current",
         "output": "content/docs/tools/editor.md",
         "record": "docs-sync/translations/tools/editor.json",
-        "outputHash": "d40f5bb2487b2e2d8945a0af31dddad2db27c9ea27192d526de3a1d7b971418e",
-        "bodyHash": "b5a887d2ee56e6c6117109c01d747cb7fd8aa736824f20c034b9073ee44a4ab8"
+        "outputHash": "8d795c7f1f1d5caa04b046a24f3f7db7bb6f610d5a53e5e240590b87e23161c9",
+        "bodyHash": "e32cfcf124ce1f7724aa4baa106033ed8a845c707806f7620d9cdfbc99f80db3"
       }
     },
     "tools/scripting": {
@@ -853,12 +846,11 @@
         }
       ],
       "translation": {
-        "status": "outdated",
+        "status": "current",
         "output": "content/docs/plugin/diagnostics/dfx2xxx.md",
         "record": "docs-sync/translations/plugin/diagnostics/dfx2xxx.json",
-        "pending": 1,
-        "outputHash": "7e853db104762c4518fced5661f3f6db26dd6034b2e6702ee39a756c94c6c993",
-        "bodyHash": "0ac15e40b1cfdabbfefcc4a7a097b155aaabb076627b0a16d0f92b61d40a7c7e"
+        "outputHash": "5f986fabf427e5080643003a539d64bf3344db782e5575db9448f7c45115f249",
+        "bodyHash": "97cc4a1d0c0ef06bc9d912e7b51b537cea44eef6e365bff3d9ed7659b5d67628"
       }
     },
     "plugin/diagnostics/dfx3xxx": {
@@ -880,12 +872,11 @@
         }
       ],
       "translation": {
-        "status": "outdated",
+        "status": "current",
         "output": "content/docs/plugin/diagnostics/dfx3xxx.md",
         "record": "docs-sync/translations/plugin/diagnostics/dfx3xxx.json",
-        "pending": 20,
-        "outputHash": "b1a66b891e39a66fa5bb5a81667ee355cf819479c665f317ddc58b9ebc72528c",
-        "bodyHash": "b51d6eef8ad11be5986d2e77d6a5706059f4ca92627def6f307b089ce37929bd"
+        "outputHash": "86b76961fbdc271c179a5bd8eb520ca733b2b65c269754fb36b2aa5cce03e1d5",
+        "bodyHash": "2d47289357254afa9360145a544967067a73c887909c58ebcdef02d68faf88b6"
       }
     },
     "plugin/diagnostics/dfx4xxx": {
@@ -903,12 +894,11 @@
         }
       ],
       "translation": {
-        "status": "outdated",
+        "status": "current",
         "output": "content/docs/plugin/diagnostics/dfx4xxx.md",
         "record": "docs-sync/translations/plugin/diagnostics/dfx4xxx.json",
-        "pending": 10,
-        "outputHash": "161b59544c137858f7aaf34eb863e69a4d50cd5486de5de44e98503a2655355b",
-        "bodyHash": "06bbea0b41b0109f9c9044fae81540aa017e9a6abf19c536f640e2e8895b1cee"
+        "outputHash": "4de1223b8d65d1fbdcbb96277c9a18f008b7cdc051a2530df7019430644306d1",
+        "bodyHash": "324648feec6d24a74cd6779bb34328ac05b951c3ada36409b51343a97c3620e7"
       }
     },
     "plugin/diagnostics/dfx5xxx": {
@@ -934,12 +924,11 @@
         }
       ],
       "translation": {
-        "status": "outdated",
+        "status": "current",
         "output": "content/docs/plugin/diagnostics/dfx5xxx.md",
         "record": "docs-sync/translations/plugin/diagnostics/dfx5xxx.json",
-        "pending": 16,
-        "outputHash": "333ec3ab48e5deb42b5462de1bb83a59f16b2ace2228ef1e5e82d18abfc5496d",
-        "bodyHash": "48ef04e330b6ba1af48c948858325d66fca8ec121353f7b168e7421deef3ab97"
+        "outputHash": "3e640479af0c5808e26a88d0d26fd4002a9dcdedb713c5af0942f36007ebc2b0",
+        "bodyHash": "1b2b2ac578123b74275313220160431c98b3d2067f7be49ea6af7aaf51a70cc6"
       }
     },
     "plugin/diagnostics/dfx6xxx": {
@@ -957,12 +946,11 @@
         }
       ],
       "translation": {
-        "status": "outdated",
+        "status": "current",
         "output": "content/docs/plugin/diagnostics/dfx6xxx.md",
         "record": "docs-sync/translations/plugin/diagnostics/dfx6xxx.json",
-        "pending": 7,
-        "outputHash": "ca383d5b42603a0d87488e624e40ff687f66a94f8f226d3e9f560d68eddad8bf",
-        "bodyHash": "6758fb9375a61ff38a3c7d3a926f049f296084152628edb8f40949b7a26fe343"
+        "outputHash": "1cbf9678eff80c0eac00c114b5e21563499de0438cec78e6548580eaf415a254",
+        "bodyHash": "6d3ed057ebebf139996343cf10a257c2f6918f4b7619f599962deae6a4bf83f3"
       }
     },
     "plugin/diagnostics/dfx7xxx": {
@@ -980,12 +968,11 @@
         }
       ],
       "translation": {
-        "status": "outdated",
+        "status": "current",
         "output": "content/docs/plugin/diagnostics/dfx7xxx.md",
         "record": "docs-sync/translations/plugin/diagnostics/dfx7xxx.json",
-        "pending": 6,
-        "outputHash": "e4351d3f16f539119d416b426a8ffe9e1d037b244d47d96932168157829c9f55",
-        "bodyHash": "362ba29cf1cc5014eb986b1184c2fd3c895605a853e82bed7500c44f46d14984"
+        "outputHash": "b567f6b6a1d70ab60f3aaddd5a853c400f18606a780ee38009d76c4605fb7210",
+        "bodyHash": "a4807cba297076c51b0c50bfb10eba92fe87ce78b9eb5422891f10c8e1518e41"
       }
     },
     "plugin/diagnostics/dfx8xxx": {
@@ -1003,12 +990,11 @@
         }
       ],
       "translation": {
-        "status": "outdated",
+        "status": "current",
         "output": "content/docs/plugin/diagnostics/dfx8xxx.md",
         "record": "docs-sync/translations/plugin/diagnostics/dfx8xxx.json",
-        "pending": 2,
-        "outputHash": "1816cadbe84e6a7da41e488777454a21f048fe3a8a9ca2ff47150031b9bc6b9f",
-        "bodyHash": "d9cc95ea395e1ca5aab5e47ab7c67b92e8d80605a625906c8b77d3bd0c0b07b0"
+        "outputHash": "e1bb1f1a9a5d784f824acbef9a1eec6e5a7846771d3dcec413fc6047ed8594a8",
+        "bodyHash": "603ff6e69ca2d232c23031c05367f9fbf2329d37b6eeecc4fab8df03a9a5aadd"
       }
     },
     "plugin/diagnostics/readme": {
@@ -1051,8 +1037,8 @@
         "status": "current",
         "output": "content/docs/plugin/getting-started.md",
         "record": "docs-sync/translations/plugin/getting-started.json",
-        "outputHash": "910eff43c7f604bd4c39c431d184f92366f3da6f44150b93bf8b8552c259d1b9",
-        "bodyHash": "4afe8d342c5fadfa9af7b4ba104be23a841d16ada9bc2b66dc69c1dad88debff"
+        "outputHash": "229465971803981ba0e75157a319af16a3d847aaf792a0f479e0575f26325d39",
+        "bodyHash": "3e4a5e1b8075ec6f4013f89c5340ade71c779ec9e6d174e941613f7a79ba23e7"
       }
     },
     "plugin/language/native-emitter-inheritance": {
@@ -1161,8 +1147,8 @@
         "status": "current",
         "output": "content/docs/plugin/tools/incremental-build-reference.md",
         "record": "docs-sync/translations/plugin/tools/incremental-build-reference.json",
-        "outputHash": "55e5062f29098aabcba012d1784fe38d1580a6be1d6390b91ea9136ecb001d51",
-        "bodyHash": "263a8ff1acf11f1ba1ad82648176e3f575b18460fcb7cbf40d9b8a123d1175a4"
+        "outputHash": "1b90683007a9abafe5c88fb4a13c91e02cae4cbebf69b6afb2ab146b81fe3219",
+        "bodyHash": "53003fe8753d8c09e39dd47a25c0cb704edd9ad775fef2a09e0103a3eee0f721"
       }
     },
     "plugin/tools/pull": {
@@ -1234,7 +1220,7 @@
   },
   "published": {
     "public/diagnostics.json": "4e97c65a76411a5e471a2f73843e4fa4b768b5e04b285661a94be1c4cacf9158",
-    "public/llms-full.txt": "684dd7ebceb7e2656597ecdb48682ac8109e8801d6dd405d8c0c86d63ca71234",
+    "public/llms-full.txt": "60be5a1dee4a836f24e0b5b23ccaf7861744844ef0a8e24b0eaa9be2be43dd7a",
     "public/llms.txt": "b261dfa0a18a45643b48c21ea219c4d31e51ae6d1d623db0706b9cbd8919f5a5"
   }
 }
