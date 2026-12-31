@@ -68,8 +68,9 @@ inherited from another source, an expression or a differing asset default blocks
 Reset that control to apply the remaining ones. A dirty asset, changed source bytes, stale dependency,
 missing baseline or mismatched asset facts also block the write. Resolve the edits and reload.
 
-The previous file is backed up under `Saved/DreamFX/Workbench/`. The workbench then queues a normal
-[source rebuild](/en/docs/plugin/tools/incremental-build-reference). Wait for its result and **Reload** to see the built defaults.
+The previous file is backed up under `Saved/DreamFX/Workbench/`. The workbench runs a
+[protected rebuild](/en/docs/plugin/tools/build-safety) of the reviewed source and waits for its result. Other pending
+files keep their normal watcher policy. **Reload** after a successful save to see the built defaults.
 The backup remains if the build fails. As with other rebuilds, despawn any live level instances first.
 The preview itself uses a transient copy. The editor checks on-disk changes and cannot detect unsaved
 text in an external editor.
@@ -79,7 +80,7 @@ text in an external editor.
 The `DreamFX.Workbench.Parameters` and `DreamFX.Workbench.Templates` automation tests check literal
 edits and compile every expanded template without saving packages. A separate rendered test creates
 unique project effects and leaves the sources, assets, backup and screenshots in the
-[test host](https://github.com/TypeDreamMoon/DreamFX/blob/f52bdb2e7fc7105b9d20c96503ff6f1846163851/Tools/TestHost/README.md). Close its editor, then run the following in PowerShell.
+[test host](https://github.com/TypeDreamMoon/DreamFX/blob/b20e133c48f95129c74a4122e2d5e262201c3bb6/Tools/TestHost/README.md). Close its editor, then run the following in PowerShell.
 
 ```powershell
 & "<EngineDir>/Engine/Binaries/Win64/UnrealEditor-Cmd.exe" "<HostDir>/DreamFXTestHost.uproject" -unattended -nosplash -RenderOffscreen -DreamFXWorkbenchCapture "-ExecCmds=Automation RunTests DreamFX.Workbench.Interaction" "-TestExit=Automation Test Queue Empty"

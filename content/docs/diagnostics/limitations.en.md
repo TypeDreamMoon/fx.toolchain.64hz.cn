@@ -41,8 +41,9 @@ remain a gap.
 overrides, event/stage snapshots and unavailable parent baselines. Standalone `.dfe` exports
 still flatten the parent relationship. See [native emitter inheritance](/en/docs/plugin/language/native-emitter-inheritance).
 
-**[DFX8015](/en/docs/diagnostics/dfx8xxx#dfx8015):** **A second event handler on one emitter.** One is representable; more are not. A standalone `.dfe`
-export cannot carry a handler's `Source` either, because there is no sibling emitter to name.
+**[DFX8015](/en/docs/diagnostics/dfx8xxx#dfx8015)** flags an unreadable event stack or a standalone export with no context for a sibling source. Export the complete system to retain [multiple receivers and handler IDs](/en/docs/language/events-and-stages).
+
+**[DFX8017](/en/docs/diagnostics/dfx8xxx#dfx8017)** protects lightweight emitters from ordinary stack replacement. Inspect them with the [Stateless actions](/en/docs/plugin/tools/stateless).
 
 **[DFX8016](/en/docs/diagnostics/dfx8xxx#dfx8016):** **Custom C++ stage classes.** Ordinary stages export as `Stage name(...)`; a stage whose class is not
 the engine's generic one does not.

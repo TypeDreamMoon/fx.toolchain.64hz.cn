@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "status": "current",
-  "sourceHash": "de35bc92e5046fcdb75f39db65868de6e5f4864215155a2fdc9faa488606f859",
-  "sourceRevision": "c6ac796202e623a3fd81d32addce75f8ef5fa8ef",
+  "status": "outdated",
+  "sourceHash": null,
+  "sourceRevision": "b20e133c48f95129c74a4122e2d5e262201c3bb6",
   "sources": [
     {
       "path": "Docs/diagnostics/limitations.md",

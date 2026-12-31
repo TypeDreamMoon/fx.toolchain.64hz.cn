@@ -3,7 +3,7 @@ title: "Editor integration"
 description: "The Tools menu, the level toolbar, Content Browser actions, the Niagara editor toolbar, the toasts, the file watcher and the settings."
 ---
 
-> [DreamFX](https://github.com/TypeDreamMoon/DreamFX/blob/f52bdb2e7fc7105b9d20c96503ff6f1846163851/README.md) » **Editor integration**
+> [DreamFX](https://github.com/TypeDreamMoon/DreamFX/blob/b20e133c48f95129c74a4122e2d5e262201c3bb6/README.md) » **Editor integration**
 
 Every place DreamFX attaches itself to the Unreal editor UI: the Tools menu, the Level Editor
 toolbar, the Content Browser asset context menus, and the Niagara system and script editor toolbars.
@@ -60,7 +60,7 @@ Added into the stock `GetAssetActions` section of the per-class asset context me
 ### System submenu
 
 `DreamFX.SystemActions` — label **DreamFX**, icon `Icons.Settings`. Its contents depend on whether
-the asset carries a DreamFX [provenance stamp](https://github.com/TypeDreamMoon/DreamFX/blob/f52bdb2e7fc7105b9d20c96503ff6f1846163851/README.md), because a generated asset and an
+the asset carries a DreamFX [provenance stamp](https://github.com/TypeDreamMoon/DreamFX/blob/b20e133c48f95129c74a4122e2d5e262201c3bb6/README.md), because a generated asset and an
 imported one need opposite things.
 
 Both kinds of system provide **Preview in DreamFX Workbench** (`DreamFX.SystemWorkbench`).
@@ -463,7 +463,7 @@ warning.
 
 ## The bridge
 
-A drop-folder channel between an outside tool — the [VSCode extension](/en/docs/tools/vscode), dream-mcp — and
+A drop-folder channel between an outside tool such as the [VSCode extension](/en/docs/tools/vscode) and
 the running editor. A request is a JSON file; the editor answers with another. A build sent this way
 is saved by the editor itself, so there is no second process writing the same packages, and it costs
 no engine boot. The bridge runs in an interactive editor only: not under `-NoDreamFXEditor`, not in a
@@ -476,7 +476,8 @@ commandlet.
 | `Intermediate/DreamSource/FX/Bridge/status.json` | the heartbeat: `protocol`, `pid`, `project`, `projectDir`, `engineDir`, `pluginVersion`, `busy`, `busyAction`, `lastResult`, `heartbeatUtc` |
 | `Intermediate/DreamSource/fx.db` | the diagnostics of the last response, for a tool that did not send the request |
 
-Protocol version `1`. The actions are `ping`, `build`, `verify`, `decompile`, `adopt`, `openAsset`,
+Protocol version `1`. The [native actions](/en/docs/plugin/tools/native-bridge) extend the same request and response.
+The existing actions are `ping`, `build`, `verify`, `decompile`, `adopt`, `openAsset`,
 `revealSource`, `refreshIndex` and `pull` ([pull](/en/docs/plugin/tools/pull#4e-editor-entry-point-the-bridge-pull-action)).
 `refreshIndex` writes the [module index](#the-module-index) without probing inputs.
 
@@ -484,7 +485,7 @@ Before the [DreamSource layout](/en/docs/start/project-layout#old-and-new-paths)
 was `Saved/DreamFX/Bridge/`, and the last diagnostics were `diagnostics.json` inside it. The files and
 the protocol are otherwise unchanged; *Migrate* deletes the old folder.
 
-`fx.db` is a SQLite database. After every response the editor replaces its `diagnostics` table in one
+`fx.db` is a SQLite database. After a non-native response the editor replaces its `diagnostics` table in one
 transaction:
 
 ```sql

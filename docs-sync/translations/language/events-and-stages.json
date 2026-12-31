@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "status": "current",
-  "sourceHash": "324d80700c7291d7a00b0e3d7902b8ed579401501ad0c4bcdf3f9494a16c1b06",
-  "sourceRevision": "c6ac796202e623a3fd81d32addce75f8ef5fa8ef",
+  "status": "outdated",
+  "sourceHash": null,
+  "sourceRevision": "b20e133c48f95129c74a4122e2d5e262201c3bb6",
   "sources": [
     {
       "path": "Docs/language/events-and-stages.md",
