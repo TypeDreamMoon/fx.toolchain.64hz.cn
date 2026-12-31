@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "status": "current",
-  "sourceHash": "3cd7720d10c9a721fb41b1d731e96f16494c885545b91288c4ba2667abd9851b",
-  "sourceRevision": "7153f1b18b0e42d343fbe3388fb9f9e6c0bc4d2c",
+  "status": "outdated",
+  "sourceHash": null,
+  "sourceRevision": "f52bdb2e7fc7105b9d20c96503ff6f1846163851",
   "sources": [
     {
       "path": "Docs/tools/incremental-builds.md",
@@ -12,5 +12,5 @@
     }
   ],
   "translationFile": "content/docs/plugin/tools/incremental-build-reference.md",
-  "translationHash": "1b90683007a9abafe5c88fb4a13c91e02cae4cbebf69b6afb2ab146b81fe3219"
+  "translationHash": "e7e1cdf7173c4e4d1d6fbc65983f851ad1d5e64c9a159002d8c7c1120e06281a"
 }

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "status": "current",
-  "sourceHash": "b4d7036da1585d6833d9e216e971b1884ed9c29752dca119dccae6ac76d8e725",
-  "sourceRevision": "6d590c5e6f775fd46f19d872df0402eea97e8b8a",
+  "status": "outdated",
+  "sourceHash": null,
+  "sourceRevision": "f52bdb2e7fc7105b9d20c96503ff6f1846163851",
   "sources": [
     {
       "path": "Docs/tools/skills.md",

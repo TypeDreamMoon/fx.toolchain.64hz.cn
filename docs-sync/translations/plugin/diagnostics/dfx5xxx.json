@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "status": "current",
-  "sourceHash": "750414d4702026a3d058f7673359a519ff7ecd6b2e003c0f98cedb31e4459d39",
-  "sourceRevision": "1570188e52b2f44666724ccc55b45e78f5d5bbc9",
+  "status": "outdated",
+  "sourceHash": null,
+  "sourceRevision": "f52bdb2e7fc7105b9d20c96503ff6f1846163851",
   "sources": [
     {
       "path": "Docs/diagnostics/DFX5xxx.md",

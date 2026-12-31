@@ -232,7 +232,7 @@ not a gate.
 - **[tools/incremental-builds.md](/en/docs/plugin/tools/incremental-build-reference)** — what a save writes, what each kind
   of edit costs, and when a build falls back to rebuilding everything.
 - **[diagnostics/](/en/docs/plugin/diagnostics/readme)** — every `DFXnnnn`.
-- **[../CHANGELOG.md](https://github.com/TypeDreamMoon/DreamFX/blob/6d590c5e6f775fd46f19d872df0402eea97e8b8a/CHANGELOG.md)** — what each release covers, and the known-issue list.
+- **[../CHANGELOG.md](https://github.com/TypeDreamMoon/DreamFX/blob/f52bdb2e7fc7105b9d20c96503ff6f1846163851/CHANGELOG.md)** — what each release covers, and the known-issue list.
 
 To ask the coverage question of your own content — what fraction of it DreamFX can already
 represent, and which gaps are worth closing — run it yourself:
@@ -244,5 +244,5 @@ pwsh -File Plugins/DreamFX/.skill/dfx.ps1 mirror-diff       # L1 text + L2 compi
 pwsh -File Plugins/DreamFX/.skill/dfx.ps1 asset-diff        # facts, independent of the exporter
 ```
 
-There are four skills for agent-assisted work: `dream-fx-create`, `dream-fx-verify`,
-`dream-fx-diagnose` and `dream-fx-decompile`.
+Use `dream-fx-create`, `dream-fx-verify`, `dream-fx-diagnose` and `dream-fx-decompile` for
+authoring, or `dream-fx-preview` for [keyframes and visual comparison](/en/docs/plugin/tools/visual-regression).

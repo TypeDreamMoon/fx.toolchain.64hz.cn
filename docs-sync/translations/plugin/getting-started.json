@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "status": "current",
-  "sourceHash": "29b8465b488b10f99fcc6280a2d317591a46b871e38514441979a6d095a6d633",
-  "sourceRevision": "6d590c5e6f775fd46f19d872df0402eea97e8b8a",
+  "status": "outdated",
+  "sourceHash": null,
+  "sourceRevision": "f52bdb2e7fc7105b9d20c96503ff6f1846163851",
   "sources": [
     {
       "path": "Docs/getting-started/quickstart.md",
@@ -12,5 +12,5 @@
     }
   ],
   "translationFile": "content/docs/plugin/getting-started.md",
-  "translationHash": "229465971803981ba0e75157a319af16a3d847aaf792a0f479e0575f26325d39"
+  "translationHash": "3e2f0cd42b2a1e1875de68d71540127efbd67cc7a09e842897e5116ce0265772"
 }

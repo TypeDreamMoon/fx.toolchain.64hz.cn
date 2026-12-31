@@ -3,7 +3,7 @@ title: "Incremental build reference"
 description: "Incremental build reference"
 ---
 
-> [DreamFX](https://github.com/TypeDreamMoon/DreamFX/blob/7153f1b18b0e42d343fbe3388fb9f9e6c0bc4d2c/README.md) » **Incremental builds**
+> [DreamFX](https://github.com/TypeDreamMoon/DreamFX/blob/f52bdb2e7fc7105b9d20c96503ff6f1846163851/README.md) » **Incremental builds**
 
 Saving a `.dfs` used to clear every stack of its system and rebuild everything, so the cost of a save
 was proportional to the size of the whole system, not to the edit. An incremental build compares the
@@ -161,6 +161,20 @@ defaults, transient placeholders — are not reported. This matters to the compa
 asset could describe itself differently before and after a garbage collection or a save, so a
 comparison of facts could depend on when the asset was last saved or collected. The build safety gate and `asset-diff` read the same facts, so
 both are stable across a save and reload.
+
+### Stable inputs after compilation
+
+As of generator 1.6, DreamFX reconciles Niagara's rapid-iteration parameter stores after async
+compilation and before it checks the final VM, evaluates build safety or records the digest.
+A deleted stage, renamed emitter or link replacing a literal can otherwise leave a copy of a
+constant on a dependent script until the next view model opens. This would make a newly saved
+system look edited on the next build.
+
+For a direct dynamic input, a previous literal can also survive under the same input name.
+The generator checks the source declaration and a live, connected override pin before removing
+that shadowed literal. Child values on the dynamic input keep their separate addresses.
+A source or asset edit that would actually discard data still goes through
+[build safety](/en/docs/plugin/tools/build-safety).
 
 ## Switching it on and off
 
